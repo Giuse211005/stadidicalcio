@@ -3,9 +3,84 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tempio del Calcio - In costruzione</title>
+  <meta name="description" content="Un atlante editoriale degli stadi europei: storie, architetture e luoghi del calcio.">
+  <title>Home | Tempio del Calcio – Guida agli Stadi Europei</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <h1>Tempio del Calcio - In costruzione</h1>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Tempio del Calcio, torna alla Home">
+      <span class="brand-mark" aria-hidden="true">TC</span>
+      <span class="brand-name">Tempio <span>del Calcio</span></span>
+    </a>
+    <nav class="site-nav" aria-label="Navigazione principale">
+      <a href="index.html" aria-current="page">Home / Atlante</a>
+      <a href="architettura.html">Storia e Architettura</a>
+      <a href="info.html">Progetto e Fonti</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="editorial-hero" aria-labelledby="page-title">
+      <p class="eyebrow">Un atlante di luoghi e passioni</p>
+      <h1 id="page-title">Dove il calcio<br><em>diventa architettura.</em></h1>
+      <p class="hero-intro">Dai catini di quartiere alle arene contemporanee: una guida agli stadi europei, alla loro storia e alle comunità che li abitano.</p>
+      <div class="hero-note">
+        <span class="note-rule" aria-hidden="true"></span>
+        <span>Europa · Stadi · Memoria</span>
+      </div>
+    </section>
+
+    <section class="catalog-section" aria-labelledby="catalog-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Esplora l'archivio</p>
+          <h2 id="catalog-title">L'atlante degli stadi</h2>
+        </div>
+        <p class="section-aside">Trova il tuo prossimo<br>luogo del cuore.</p>
+      </div>
+
+      <form class="filter-panel" aria-label="Filtri per il catalogo degli stadi">
+        <div class="filter-field filter-search">
+          <label for="stadium-search">Nome, città o architetto</label>
+          <input id="stadium-search" name="ricerca" type="search" placeholder="Es. San Siro, Milano o Stacchini">
+        </div>
+        <div class="filter-field">
+          <label for="country-filter">Nazione</label>
+          <select id="country-filter" name="nazione">
+            <option value="">Tutte le nazioni</option>
+          </select>
+        </div>
+        <div class="filter-field">
+          <label for="capacity-filter">Capienza minima</label>
+          <select id="capacity-filter" name="capienza">
+            <option value="">Qualsiasi capienza</option>
+            <option value="20000">20.000 posti</option>
+            <option value="40000">40.000 posti</option>
+            <option value="60000">60.000 posti</option>
+            <option value="80000">80.000 posti</option>
+          </select>
+        </div>
+        <div class="filter-field">
+          <label for="sort-filter">Ordina per</label>
+          <select id="sort-filter" name="ordinamento">
+            <option value="nome">Nome A–Z</option>
+            <option value="capienza-desc">Capienza maggiore</option>
+            <option value="capienza-asc">Capienza minore</option>
+            <option value="anno">Anno di costruzione</option>
+          </select>
+        </div>
+      </form>
+
+      <div id="catalogo-stadi" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="index.html">Tempio del Calcio</a>
+    <span>Un viaggio tra gli stadi d'Europa</span>
+  </footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+  <script src="js/catalogo.js"></script>
 </body>
 </html>
