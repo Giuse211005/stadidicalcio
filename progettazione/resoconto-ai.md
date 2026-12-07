@@ -14,3 +14,21 @@ Ho controllato manualmente ogni immagine su Wikimedia Commons aprendo la scheda 
 **Problemi risolti:**
 - Distinzione tra l'indirizzo della pagina web di Wikimedia e l'indirizzo diretto del file immagine (risolto usando "Copia collegamento immagine").
 - Formattazione numerica di `anno_costruzione` e `capienza` come numeri interi senza punti delle migliaia per permettere il futuro filtraggio in JavaScript.
+## Sessione 2
+
+**Che cosa è stato chiesto:**
+Ho chiesto a GitHub Copilot di creare le 3 pagine HTML del sito (`index.html`, `architettura.html`, `info.html`), il foglio di stile condiviso (`css/style.css`) e lo script `js/catalogo.js` per scaricare e leggere i dati dal Foglio Google CSV pubblico tramite Papa Parse, implementare i filtri di ricerca e ordinamento, gestire i 4 stati dell'interfaccia e integrare l'API pubblica di Wikipedia tramite finestra modale `<dialog>`.
+
+**Che cosa è stato usato, modificato o scartato:**
+- **Usato:** L'intera struttura HTML5, le variabili CSS `:root` con i font Google (*Playfair Display* e *Inter*), la logica di filtraggio in JavaScript puro e la chiamata all'endpoint REST di Wikipedia.
+- **Modificato:** Ho collegato l'URL CSV pubblico del database e sincronizzato i file tramite Git da VS Code sul ramo `main`. Ho rivisto e riscritto i testi editoriali (titoli, sottotitoli e paragrafi descrittivi) nelle pagine index.html, architettura.html e info.html generati inizialmente da Copilot, per renderli più coerenti con il taglio narrativo che volevo dare al sito.
+- **Scartato:** Ho scartato l'esecuzione degli script di verifica automatica da terminale basati su Python e Node.js proposti da Copilot, poiché non richiesti dallo stack del progetto e non installati sul computer.
+
+
+**Come è stato verificato:**
+Dopo aver attivato GitHub Pages sulla repository pubblica (`https://giuse211005.github.io/stadidicalcio/`), ho verificato dal vivo nel browser il caricamento di tutte e 10 le schede degli stadi, la visualizzazione delle fotografie con relativa licenza, il funzionamento dei filtri e l'apertura dei riassunti storici da Wikipedia.
+
+**Problemi risolti:**
+- Installazione di Git su Windows e configurazione dell'identità locale (`git config --global user.name` e `user.email`) necessaria per eseguire il primo commit.
+- Collegamento manuale al repository remoto già presente su GitHub tramite `git remote add origin` e `git push -u origin main`.
+- Verifica del sito tramite protocollo HTTPS su GitHub Pages dopo aver riscontrato che l'apertura diretta del file locale (`file://`) causava il blocco CORS del browser verso il CSV esterno.
