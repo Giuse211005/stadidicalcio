@@ -64,17 +64,12 @@ select:focus-visible {
   flex: 0 0 auto;
 }
 
-.brand-mark {
-  display: grid;
+.brand-logo {
+  display: block;
   width: 40px;
   height: 40px;
-  place-items: center;
-  color: var(--paper);
-  background: var(--field);
-  border-radius: 50%;
-  font-family: var(--serif);
-  font-size: 14px;
-  letter-spacing: 0.04em;
+  flex: 0 0 auto;
+  object-fit: contain;
 }
 
 .brand-name {
@@ -127,26 +122,48 @@ main {
   border-bottom: 1px solid var(--line);
 }
 
-.editorial-hero::after {
+.page-hero::after {
   position: absolute;
   top: 87px;
   right: 7%;
   width: clamp(150px, 22vw, 280px);
   aspect-ratio: 1;
-  border: 1px solid rgba(27, 67, 50, 0.19);
+  border: 1px solid var(--line);
   border-radius: 50%;
   content: "";
 }
 
-.editorial-hero::before {
+.page-hero::before {
   position: absolute;
   top: 112px;
   right: calc(7% + 25px);
   width: clamp(100px, 17vw, 230px);
   aspect-ratio: 1;
-  border: 1px solid rgba(176, 137, 104, 0.45);
+  border: 1px solid var(--brass);
   border-radius: 50%;
   content: "";
+}
+
+.home-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(24px, 4vw, 56px);
+  min-height: 0;
+  padding: 64px 0 56px;
+}
+
+.hero-copy {
+  min-width: 0;
+}
+
+.home-hero .hero-stadium-image {
+  display: block;
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  object-fit: contain;
+  justify-self: end;
 }
 
 .eyebrow {
@@ -182,6 +199,11 @@ h3 {
   font-weight: 500;
   letter-spacing: -0.055em;
   line-height: 0.99;
+}
+
+.home-hero h1 {
+  max-width: none;
+  font-size: clamp(42px, 6.5vw, 84px);
 }
 
 .editorial-hero h1 em {
@@ -678,11 +700,22 @@ h3 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .editorial-hero::after {
+  .home-hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 30px;
+    padding: 54px 0 48px;
+  }
+
+  .home-hero .hero-stadium-image {
+    width: min(100%, 560px);
+    justify-self: center;
+  }
+
+  .page-hero::after {
     right: 2%;
   }
 
-  .editorial-hero::before {
+  .page-hero::before {
     right: calc(2% + 22px);
   }
 }
@@ -706,7 +739,7 @@ h3 {
     padding: 16px 0 12px;
   }
 
-  .brand-mark {
+  .brand-logo {
     width: 35px;
     height: 35px;
   }
@@ -733,14 +766,18 @@ h3 {
     padding: 66px 0 49px;
   }
 
-  .editorial-hero::after {
+  .home-hero {
+    padding: 48px 0 42px;
+  }
+
+  .page-hero::after {
     top: 45px;
     right: -52px;
     width: 150px;
     opacity: 0.8;
   }
 
-  .editorial-hero::before {
+  .page-hero::before {
     top: 60px;
     right: -37px;
     width: 120px;
@@ -751,6 +788,10 @@ h3 {
   .page-hero h1 {
     max-width: 100%;
     font-size: clamp(46px, 13vw, 64px);
+  }
+
+  .home-hero h1 {
+    font-size: clamp(42px, 11vw, 64px);
   }
 
   .hero-intro {
