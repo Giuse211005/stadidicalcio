@@ -31,7 +31,7 @@ Gli esempi sono tratti dalla riga con `id` `1` del CSV pubblico. I dieci URL `im
 
 ## Aggiornamento e visualizzazione
 
-I dati vengono aggiornati dal curatore del progetto direttamente nel foglio Google Fogli; il repository non indica il nome di una persona specifica. Il foglio è pubblicato come CSV e il sito lo scarica a runtime: un aggiornamento dei valori non richiede modifiche al codice, purché restino invariati i nomi delle colonne richieste.
+I dati vengono aggiornati da giuse211005 (autore e manutentore del progetto) direttamente nel foglio Google Fogli. Il foglio è pubblicato come CSV e il sito lo scarica a runtime: un aggiornamento dei valori non richiede modifiche al codice, purché restino invariati i nomi delle colonne richieste.
 
 La pagina `index.html` mostra le schede generate per gli stadi e consente di cercare per nome, città o architetto, filtrare per nazione e capienza minima e ordinare per nome, capienza o anno. Le schede presentano immagine e licenza, nome, città, nazione, anno di costruzione, capienza, architetto e descrizione; il pulsante di approfondimento recupera un estratto da Wikipedia tramite la sua API REST pubblica.
 

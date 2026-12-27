@@ -266,6 +266,11 @@
   }
 
   function renderCatalog() {
+    if (stadiums.length === 0) {
+      showState("Nessuno stadio è attualmente disponibile nell'archivio.", "Riprova", loadStadiums);
+      return;
+    }
+
     var results = getFilteredStadiums();
     if (results.length === 0) {
       showState("Nessuno stadio corrisponde ai criteri selezionati", "Azzera i filtri", function () {

@@ -58,12 +58,13 @@ Ho verificato i requisiti tecnici della traccia (libreria da CDN, responsive e a
 
 **Che cosa è stato usato, modificato o scartato:**
 - **Usato:** La procedura per avviare il sito in locale con l'estensione Live Server (`http://127.0.0.1:5500/`), la verifica della presenza di Papa Parse in `index.html` e il report di accessibilità generato da Copilot.
-- **Modificato:** In `css/style.css` ho sostituito il colore `#B08968` nei testi numerici (`.card-number` e numeri della lista delle fonti) con una tonalità ottone più scura definita in `:root` ([inserisci nome variabile e codice colore usati da Copilot, es. `#7D5A3E`]), mantenendo `#B08968` per gli elementi decorativi. Nella regola `:focus-visible` ho cambiato il colore dell'outline da `#B08968` a `#1B4332` mantenendo uno spessore di 3 px ben staccato.
+- **Modificato:** In `css/style.css` ho sostituito il colore `#B08968` nei testi numerici (`.card-number` e numeri della lista delle fonti) con una tonalità ottone più scura definita in `:root`, mantenendo `#B08968` per gli elementi decorativi. Nella regola `:focus-visible` ho cambiato il colore dell'outline da `#B08968` a `#1B4332` mantenendo uno spessore di 3 px ben staccato.
 - **Scartato:** Non ho modificato la struttura HTML né i grigi secondari già conformi (`#5D5B55` e `#686660`), e ho evitato di testare il caricamento del CSV dall'anteprima interna `file:///`.
 
 **Come è stato verificato:**
-- Ho verificato tramite Copilot i rapporti di contrasto prima della modifica (`#B08968` su `#F5F2EB`: 2,84:1; `#5D5B55`: 6,07:1; `#686660`: 5,13:1) e ho controllato i nuovi valori dopo la correzione ([inserisci i rapporti confermati da Copilot]).
-- [Controlli pratici nel browser: test di navigazione con tasto Tab su menu, filtri e schede; verifica responsive a 375, 768 e 1280 px; caricamento dei 10 stadi su Live Server / GitHub Pages.]
+- Ho verificato tramite Copilot i rapporti di contrasto prima della modifica (`#B08968` su `#F5F2EB`: 2,84:1; `#5D5B55`: 6,07:1; `#686660`: 5,13:1) e ho controllato i nuovi valori dopo la correzione.
+- Verificato su GitHub Pages il caricamento dei 10 stadi; ricontrollato nel browser locale il layout a 375, 768 e 1280 px senza scorrimento orizzontale il 27 dicembre 2026.
+- [Da completare: test manuale di navigazione con Tab su menu, filtri e schede.]
 
 **Problemi risolti:**
 - Risolto il blocco nel caricamento del catalogo CSV in locale (dovuto all'apertura come `file:///` e alle restrizioni CORS) passando a Live Server.
@@ -102,8 +103,8 @@ Ho chiesto di eliminare la piccola linea orizzontale decorativa davanti alla scr
 - **Scartato:** Non sono stati modificati i colori in `:root`, i contrasti corretti in precedenza (incluso `.card-number`), le regole `:focus-visible`, i testi né gli attributi di accessibilità.
 
 **Come è stato verificato:**
-- [Controllo nel browser: controllata la sezione hero senza la linea decorativa e tutte e 10 le schede del catalogo su Live Server / GitHub Pages.]
-- [Conferma la verifica responsive a 375, 768 e 1280 px, controllando che su smartphone non ci siano spazi vuoti eccessivi né scorrimento orizzontale.]
+- Verificato nel repository che la hero non contiene la linea decorativa; su GitHub Pages il catalogo mostra tutte e 10 le schede.
+- Verificato nel browser locale il layout a 375, 768 e 1280 px senza scorrimento orizzontale il 27 dicembre 2026.
 
 **Problemi risolti:**
 - Ripulita la parte inferiore della sezione hero eliminando il tratto decorativo prima di `STADI · STORIA · CURIOSITÀ`.
@@ -123,8 +124,9 @@ Sostituire i contenuti della terza pagina (`info.html`, voce di menu "Dati e Cur
 - **Scartato:** Non ho lasciato che l'AI generasse curiosità, numeri o URL a memoria, per evitare errori e link inesistenti; ho escluso dalle schede editoriali i riferimenti alla capienza attuale per non entrare in conflitto con i dati dinamici del CSV. Sono rimasti invariati il nome del file `info.html`, l'header, il footer, `index.html`, `architettura.html` e `js/catalogo.js`.
 
 **Come è stato verificato:**
-- [Controllo effettuato nel browser su Live Server o su GitHub Pages dopo `Ctrl + F5`: es. verifica che i numeri calcolati in `info.html` corrispondano ai dati del Foglio Google (10 stadi), controllo degli stati del CSV e apertura dei link esterni alle fonti per accertarne il funzionamento e la coerenza dei fatti.]
-- [Verifica grafica e di accessibilità: layout a 375, 768 e 1280 px senza scorrimento orizzontale, contrasto leggibile e navigazione con tasto Tab.]
+- Su GitHub Pages sono stati verificati i 10 stadi, le statistiche dell'archivio e l'apertura della modale Wikipedia; non sono emersi errori in console. Il layout è stato ricontrollato nel browser locale a 375, 768 e 1280 px senza scorrimento orizzontale il 27 dicembre 2026.
+- Verificato nel browser locale, con CSV di prova, il caso senza righe valide, il pulsante «Riprova» e la distinzione dal filtro senza corrispondenze.
+- [Da completare: prova manuale della navigazione da tastiera, verifica live degli stati CSV di errore e dei link esterni alle fonti.]
 
 **Problemi risolti:**
 - Trasformata la terza pagina in un contenuto realmente pertinente ("Dati e Curiosità") senza rompere i link del menu né perdere il riquadro di fonti e licenze richiesto dalla traccia.
@@ -165,8 +167,8 @@ Ho chiesto di generare due nuove illustrazioni PNG nello stesso stile isometrico
 - **Scartato / mantenuto invariato:** Non sono stati modificati `index.html`, `js/catalogo.js`, `js/dati.js`, l'header, il footer, i colori in `:root`, le regole `:focus-visible` né la gerarchia dei titoli (un solo `<h1>` per pagina).
 
 **Come è stato verificato:**
-- [Conferma del controllo in Live Server / GitHub Pages dopo `Ctrl + F5`: verifica che le tre illustrazioni hero abbiano dimensioni coerenti, che non compaia alcun rettangolo bianco attorno alle immagini e che non siano rimasti residui dei due cerchi in `architettura.html`.]
-- [Conferma della verifica responsive a 375, 768 e 1280 px su entrambe le pagine, controllando che su smartphone le immagini vadano sotto il titolo senza tagli né scorrimento orizzontale.]
+- [Da completare: controllo visivo che le tre illustrazioni hero abbiano dimensioni coerenti, non mostrino un rettangolo bianco e che non restino residui dei cerchi in `architettura.html`.]
+- Verificato nel browser locale il layout responsive a 375, 768 e 1280 px senza scorrimento orizzontale il 27 dicembre 2026.
 
 **Problemi risolti:**
 - Uniformata l'identità visiva delle tre pagine principali sostituendo il segnaposto geometrico in `architettura.html` e bilanciando la parte iniziale di `info.html` con illustrazioni isometriche coerenti con la home.
@@ -185,8 +187,9 @@ Prompt per GitHub Copilot in VS Code (modalità Agent) per rendere cliccabili le
 
 **Come è stato verificato:**
 - Controllato in VS Code il riepilogo delle modifiche (`2 files changed, +13 -1`, `git diff --check` pulito) e verificata la corrispondenza tra `href="#catalog-title"` e `<h2 id="catalog-title">`.
-- [Presenza del contenitore con classe `hero-note` affinché le regole CSS vengano applicate e chiusura corretta dei tag `<a>` e `<span>` su tutta la riga.]
-- [Prove in Live Server / GitHub Pages dopo `Ctrl + F5`: clic sui tre link (`Stadi`, `Storia`, `Curiosità`), resa dell'hover, visibilità del contorno di focus con tasto `Tab` e verifica responsive a 375, 768 e 1280 px senza scorrimento orizzontale.]
+- Verificati nel repository il contenitore `.hero-note`, i tre link e i separatori non interattivi.
+- Verificato nel browser locale il layout responsive a 375, 768 e 1280 px senza scorrimento orizzontale il 27 dicembre 2026.
+- [Da completare: prova manuale dei tre link, dello stato hover e del contorno di focus con il tasto Tab.]
 
 **Problemi risolti:**
 - Rese interattive le tre parole chiave nella hero di `index.html` come collegamenti rapidi a catalogo, storia e curiosità, preservando coerenza visiva e accessibilità (separatori nascosti agli screen reader e focus da tastiera).
@@ -219,13 +222,13 @@ Ho chiesto di popolare i tre riquadri della sezione «Tre prospettive — Legger
 - **Modificato:**
   - In `architettura.html` i tre riquadri (`01 La città`, `02 La struttura`, `03 Le persone`) sono stati trasformati in tab accessibili (`role="tablist"`, `role="tab"`, `aria-selected`, `aria-controls`) collegati a pannelli (`role="tabpanel"`), ciascuno con una griglia di 10 schede e link cliccabili «Fonte: ...» con `target="_blank" rel="noopener noreferrer"`.
   - Creato `js/prospettive.js` per gestire il cambio tra le tre prospettive e la navigazione da tastiera.
-  - In `css/style.css` impostato il layout responsive della griglia con i link alle fonti allineati in basso (`margin-top: auto`) e applicata la separazione visiva tra controlli cliccabili e contenuto: [superficie chiara con bordo/ombra/effetto sollevamento ed etichetta d'azione sui 3 tab, indicatore sul tab attivo, intestazione del pannello selezionato e schede degli stadi piatte con solo `border-top`].
+  - In `css/style.css` impostato il layout responsive della griglia con i link alle fonti allineati in basso (`margin-top: auto`) e applicata la separazione visiva tra controlli cliccabili e contenuto: superficie chiara con bordo/ombra/effetto sollevamento ed etichetta d'azione sui 3 tab, indicatore sul tab attivo, intestazione del pannello selezionato e schede degli stadi piatte con solo `border-top`.
 - **Scartato / mantenuto invariato:** Non ho fatto generare fatti, indirizzi, date o URL a memoria e ho escluso le cifre sulle capienze attuali per evitare discrepanze con il CSV dinamico. Sono rimasti invariati `index.html`, `info.html`, `js/catalogo.js`, `js/dati.js`, header, footer, logo, illustrazione hero, variabili colore in `:root` e gerarchia `h1 -> h2 -> h3`.
 
 **Come è stato verificato:**
 - [Controllo in Live Server / GitHub Pages dopo `Ctrl + F5`: verifica che per ciascuna delle tre prospettive compaiano 10 schede, che i 3 tab cliccabili si distinguano subito dalle schede informative sottostanti e che i link «Fonte: ...» siano allineati anche sulle schede con due fonti, come Camp Nou.]
 - [Verifica di accessibilità e dei link: cambio tab con mouse, `Tab`, `Invio`/`Spazio` e frecce direzionali, contorno `:focus-visible` leggibile e apertura a campione dei link esterni.]
-- [Verifica responsive a 375, 768 e 1280 px senza scorrimento orizzontale.]
+- Verificato nel browser locale il layout a 375, 768 e 1280 px senza scorrimento orizzontale il 27 dicembre 2026.
 
 **Problemi risolti:**
 - Arricchita `architettura.html` con dati verificati per i 10 stadi senza rendere i tre riquadri originali troppo stretti o lunghi, adottando la struttura a tab con pannello a tutta larghezza.

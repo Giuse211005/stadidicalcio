@@ -9,6 +9,10 @@
   --ink: #1E1E1E;
   --muted: #5D5B55;
   --line: rgba(30, 30, 30, 0.18);
+  --input-border: rgba(30, 30, 30, 0.32);
+  --surface-soft: rgba(255, 255, 255, 0.48);
+  --placeholder: #686660;
+  --white: #FFFFFF;
   --serif: 'Playfair Display', Georgia, serif;
   --sans: 'Inter', Arial, sans-serif;
 }
@@ -277,7 +281,7 @@ h3 {
   grid-template-columns: minmax(180px, 1.4fr) repeat(3, minmax(145px, 1fr));
   gap: 17px;
   padding: 23px;
-  background: rgba(255, 255, 255, 0.48);
+  background: var(--surface-soft);
   border: 1px solid var(--line);
 }
 
@@ -301,14 +305,14 @@ h3 {
   padding: 0 12px;
   color: var(--ink);
   background: var(--paper);
-  border: 1px solid rgba(30, 30, 30, 0.32);
+  border: 1px solid var(--input-border);
   border-radius: 0;
   font: inherit;
   font-size: 12px;
 }
 
 .filter-field input::placeholder {
-  color: #686660;
+  color: var(--placeholder);
   opacity: 1;
 }
 
@@ -587,7 +591,7 @@ h3 {
   flex-direction: column;
   padding: 25px;
   color: var(--muted);
-  background: #FFFFFF;
+  background: var(--white);
   border: 1.5px solid var(--line);
   border-bottom: 3px solid var(--field);
   box-shadow: 0 3px 12px var(--line);
@@ -1043,7 +1047,7 @@ h3 {
   }
 
   main {
-    overflow: hidden;
+    overflow-x: clip;
   }
 
   .editorial-hero {
