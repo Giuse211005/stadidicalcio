@@ -222,21 +222,12 @@ h3 {
 }
 
 .hero-note {
-  display: flex;
-  align-items: center;
-  gap: 12px;
   margin-top: 35px;
   color: var(--field);
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-}
-
-.note-rule {
-  width: 35px;
-  height: 1px;
-  background: var(--brass);
 }
 
 .catalog-section {
@@ -334,21 +325,31 @@ h3 {
 .stadium-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
-  gap: 24px;
+  column-gap: 24px;
+  row-gap: 0;
   margin-top: 30px;
 }
 
 .stadium-card {
+  display: grid;
+  grid-row: span 8;
+  grid-template-rows: subgrid;
   min-width: 0;
+  margin-bottom: 24px;
   background: var(--paper);
   border: 1px solid var(--line);
 }
 
 .stadium-card figure {
+  display: grid;
+  grid-row: span 2;
+  grid-template-rows: subgrid;
   margin: 0;
 }
 
 .stadium-image {
+  grid-row: 1;
+  grid-column: 1;
   display: block;
   width: 100%;
   aspect-ratio: 16 / 10;
@@ -357,6 +358,8 @@ h3 {
 }
 
 .stadium-image-unavailable {
+  grid-row: 1;
+  grid-column: 1;
   display: grid;
   min-height: 180px;
   aspect-ratio: 16 / 10;
@@ -383,6 +386,9 @@ h3 {
 }
 
 .stadium-card-content {
+  display: grid;
+  grid-row: span 6;
+  grid-template-rows: subgrid;
   padding: 20px;
 }
 
@@ -404,7 +410,9 @@ h3 {
 
 .stadium-facts {
   display: grid;
+  grid-row: span 2;
   grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: subgrid;
   gap: 12px;
   margin: 0 0 17px;
   padding: 14px 0;
@@ -856,8 +864,13 @@ h3 {
   }
 
   .stadium-grid {
-    gap: 16px;
+    column-gap: 16px;
+    row-gap: 0;
     margin-top: 22px;
+  }
+
+  .stadium-card {
+    margin-bottom: 16px;
   }
 
   .stadium-card-content {

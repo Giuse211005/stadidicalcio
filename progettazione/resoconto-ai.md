@@ -50,3 +50,60 @@ Ho controllato l'anteprima in VS Code a 375, 768 e 1280 px verificando che logo 
 - Eliminati i due cerchi decorativi sovrapposti e lo spazio vuoto eccessivo attorno all'illustrazione nella sezione hero, ottenendo proporzioni equilibrate tra titolo e immagine.
 - Sostituito il segnaposto circolare `TC` nell'header con il logo grafico in tutte e tre le pagine mantenendo l'identità visiva coerente.
 
+## Sessione 4
+
+**Che cosa è stato chiesto:**
+Ho verificato i requisiti tecnici della traccia (libreria da CDN, responsive e accessibilità) con il supporto di Google Gemini e ho chiesto a GitHub Copilot su VS Code di controllare `index.html`, `architettura.html`, `info.html`, `css/style.css` e `js/catalogo.js` sui 5 punti di accessibilità, per poi applicare le correzioni emerse in `css/style.css`. Ho inoltre chiesto come risolvere l'errore di caricamento del catalogo CSV in anteprima locale.
+
+**Che cosa è stato usato, modificato o scartato:**
+- **Usato:** La procedura per avviare il sito in locale con l'estensione Live Server (`http://127.0.0.1:5500/`), la verifica della presenza di Papa Parse in `index.html` e il report di accessibilità generato da Copilot.
+- **Modificato:** In `css/style.css` ho sostituito il colore `#B08968` nei testi numerici (`.card-number` e numeri della lista delle fonti) con una tonalità ottone più scura definita in `:root` ([inserisci nome variabile e codice colore usati da Copilot, es. `#7D5A3E`]), mantenendo `#B08968` per gli elementi decorativi. Nella regola `:focus-visible` ho cambiato il colore dell'outline da `#B08968` a `#1B4332` mantenendo uno spessore di 3 px ben staccato.
+- **Scartato:** Non ho modificato la struttura HTML né i grigi secondari già conformi (`#5D5B55` e `#686660`), e ho evitato di testare il caricamento del CSV dall'anteprima interna `file:///`.
+
+**Come è stato verificato:**
+- Ho verificato tramite Copilot i rapporti di contrasto prima della modifica (`#B08968` su `#F5F2EB`: 2,84:1; `#5D5B55`: 6,07:1; `#686660`: 5,13:1) e ho controllato i nuovi valori dopo la correzione ([inserisci i rapporti confermati da Copilot]).
+- [Indica quali controlli pratici hai già fatto nel browser: es. test di navigazione con tasto Tab su menu, filtri e schede; verifica responsive a 375, 768 e 1280 px; caricamento dei 10 stadi su Live Server / GitHub Pages.]
+
+**Problemi risolti:**
+- Risolto il blocco nel caricamento del catalogo CSV in locale (dovuto all'apertura come `file:///` e alle restrizioni CORS) passando a Live Server.
+- Portati a contrasto adeguato i numeri di `.card-number` e della lista delle fonti e reso più visibile l'indicatore di focus da tastiera (`:focus-visible`).
+
+## Sessione 5
+
+**Che cosa è stato chiesto:**
+Ho chiesto a GitHub Copilot su VS Code di verificare il progetto rispetto ai requisiti sui dati (sorgente CSV esterna, `dati/SCHEMA.md`, gestione dei quattro stati, citazioni di fonti e licenze nell'interfaccia e assenza di chiavi segrete). Dopo il report, gli ho chiesto di creare `dati/SCHEMA.md`, aggiungere le attribuzioni esplicite in pagina e aggiornare `info.html` mantenendo il contrasto accessibile.
+
+**Che cosa è stato usato, modificato o scartato:**
+- **Usato:** Il report di verifica su catalogo CSV, stati di errore e scansione di sicurezza dei 6 file testuali della repository; il nuovo file `dati/SCHEMA.md` con gli 11 campi, 10 record confermati dal CSV pubblico, chiave primaria, modalità di aggiornamento, contenuti mostrati e diagramma Mermaid.
+- **Modificato:** In `index.html` è stata aggiunta la citazione esplicita di Google Fogli e Wikimedia Commons sotto `#catalogo-stadi`; in `js/catalogo.js` è stata inserita nella finestra modale la nota sulla licenza CC BY-SA 4.0 per i testi di Wikipedia; `info.html` è stato aggiornato sostituendo i riferimenti generici alle "fonti future" con le fonti e gli strumenti effettivamente utilizzati; in `css/style.css` le nuove note riutilizzano esclusivamente le variabili `--muted` e `--field`.
+- **Scartato:** Non sono stati toccati il funzionamento dei filtri, gli stati di errore già gestiti né le correzioni di contrasto e focus effettuate in precedenza.
+
+**Come è stato verificato:**
+- Confermato che `#catalogo-stadi` in `index.html` è vuoto e popolato dinamicamente da Google Fogli tramite Papa Parse e `js/catalogo.js`, e che sono gestiti caricamento, dati, nessun risultato ed errori (sia nel catalogo sia nella modale Wikipedia).
+- Confermata l'assenza di chiavi API, token o credenziali nei 6 file testuali della repository.
+- Verificato il contrasto delle nuove note in `css/style.css`: `--muted` (6,07:1) e `--field` (9,91:1) sullo sfondo.
+- [Aggiungi qui la conferma del controllo visivo dopo aver aperto `dati/SCHEMA.md` e testato le note in Live Server o su GitHub Pages.]
+
+**Problemi risolti:**
+- Colmata l'assenza di `dati/SCHEMA.md` nella cartella `dati/`.
+- Rese esplicite e leggibili nell'interfaccia le fonti e le licenze dei dati esterni (Google Fogli, Wikimedia Commons e Wikipedia CC BY-SA 4.0), eliminando i riferimenti generici alle "fonti future" in `info.html`.
+
+## Sessione 6
+
+**Che cosa è stato chiesto:**
+Ho chiesto prima come eliminare la piccola linea orizzontale decorativa davanti alla scritta `STADI · STORIA · CURIOSITÀ` nella sezione hero, e poi come chiedere a GitHub Copilot su VS Code di allineare verticalmente i testi e i pulsanti verdi `Scheda storica Wikipedia` su tutte le schede del catalogo degli stadi.
+
+**Che cosa è stato usato, modificato o scartato:**
+- **Usato:** [indica se hai tolto la linea manualmente in `index.html` oppure usando il prompt su Copilot] e il prompt per Copilot in VS Code dedicato all'allineamento verticale delle schede dentro `#catalogo-stadi`.
+- **Modificato:**
+  - In `index.html` (e, se presente, nella relativa regola in `css/style.css`) è stata rimossa la linea decorativa prima di `STADI · STORIA · CURIOSITÀ`, mantenendo la scritta allineata a sinistra senza rientri.
+  - In `css/style.css` [aggiungi `e in js/catalogo.js` se Copilot lo ha toccato] è stato sistemato il layout della griglia delle schede [specifica la tecnica effettivamente usata da Copilot, es. `align-items: stretch` e CSS Subgrid], così che immagine, didascalia, titolo/località, anno di costruzione/capienza, architetto, descrizione e pulsante `Scheda storica Wikipedia` risultino allineati sulla stessa riga orizzontale in ogni riga della griglia.
+- **Scartato:** Non sono stati modificati i colori in `:root`, i contrasti corretti in precedenza (incluso `.card-number`), le regole `:focus-visible`, i testi né gli attributi di accessibilità.
+
+**Come è stato verificato:**
+- [Conferma il controllo nel browser: es. controllata la sezione hero senza la linea decorativa e tutte e 10 le schede del catalogo su Live Server / GitHub Pages.]
+- [Conferma la verifica responsive a 375, 768 e 1280 px, controllando che su smartphone non ci siano spazi vuoti eccessivi né scorrimento orizzontale.]
+
+**Problemi risolti:**
+- Ripulita la parte inferiore della sezione hero eliminando il tratto decorativo prima di `STADI · STORIA · CURIOSITÀ`.
+- Eliminato il disallineamento verticale tra le schede affiancate causato dalla diversa lunghezza di titoli (es. *Estadio Santiago Bernabéu*) e nomi degli architetti (es. *Camp Nou*), portando tutti i blocchi informativi e i pulsanti verdi alla stessa altezza.
