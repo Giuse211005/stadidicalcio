@@ -208,3 +208,25 @@ Comparire il logo del sito nella scheda del browser (favicon) su tutte e tre le 
 
 **Problemi risolti:**
 - Sostituita l'icona generica del browser con il logo del sito in tutte le pagine HTML mantenendo percorsi relativi compatibili con la pubblicazione su GitHub Pages.
+
+## Sessione 12
+
+**Che cosa è stato chiesto:**
+Ho chiesto di popolare i tre riquadri della sezione «Tre prospettive — Leggere uno stadio» in `architettura.html` (`01 La città`, `02 La struttura`, `03 Le persone`) con informazioni reali e verificate per tutti e 10 gli stadi del catalogo, evitando dati inventati o conflitti con le capienze del CSV. Dopo aver controllato la prima resa grafica, ho utilizzato un secondo prompt per GitHub Copilot per rendere visivamente evidente la differenza tra i 3 riquadri cliccabili in alto e le 10 schede informative sottostanti.
+
+**Che cosa è stato usato, modificato o scartato:**
+- **Usato:** Link ufficiali ed enciclopedici inseriti direttamente nel prompt (siti ufficiali di Liverpool FC, FC Barcelona / Espai Barça, Real Madrid, AFC Ajax, Borussia Dortmund, Inter, AC Milan e Wembley Stadium; approfondimenti di San Siro Milano, Artribune, Studio Majowiecki e The Roman Empire; voci Wikipedia IT/EN).
+- **Modificato:**
+  - In `architettura.html` i tre riquadri (`01 La città`, `02 La struttura`, `03 Le persone`) sono stati trasformati in tab accessibili (`role="tablist"`, `role="tab"`, `aria-selected`, `aria-controls`) collegati a pannelli (`role="tabpanel"`), ciascuno con una griglia di 10 schede e link cliccabili «Fonte: ...» con `target="_blank" rel="noopener noreferrer"`.
+  - Creato `js/prospettive.js` per gestire il cambio tra le tre prospettive e la navigazione da tastiera.
+  - In `css/style.css` impostato il layout responsive della griglia con i link alle fonti allineati in basso (`margin-top: auto`) e applicata la separazione visiva tra controlli cliccabili e contenuto: [superficie chiara con bordo/ombra/effetto sollevamento ed etichetta d'azione sui 3 tab, indicatore sul tab attivo, intestazione del pannello selezionato e schede degli stadi piatte con solo `border-top`].
+- **Scartato / mantenuto invariato:** Non ho fatto generare fatti, indirizzi, date o URL a memoria e ho escluso le cifre sulle capienze attuali per evitare discrepanze con il CSV dinamico. Sono rimasti invariati `index.html`, `info.html`, `js/catalogo.js`, `js/dati.js`, header, footer, logo, illustrazione hero, variabili colore in `:root` e gerarchia `h1 -> h2 -> h3`.
+
+**Come è stato verificato:**
+- [Controllo in Live Server / GitHub Pages dopo `Ctrl + F5`: verifica che per ciascuna delle tre prospettive compaiano 10 schede, che i 3 tab cliccabili si distinguano subito dalle schede informative sottostanti e che i link «Fonte: ...» siano allineati anche sulle schede con due fonti, come Camp Nou.]
+- [Verifica di accessibilità e dei link: cambio tab con mouse, `Tab`, `Invio`/`Spazio` e frecce direzionali, contorno `:focus-visible` leggibile e apertura a campione dei link esterni.]
+- [Verifica responsive a 375, 768 e 1280 px senza scorrimento orizzontale.]
+
+**Problemi risolti:**
+- Arricchita `architettura.html` con dati verificati per i 10 stadi senza rendere i tre riquadri originali troppo stretti o lunghi, adottando la struttura a tab con pannello a tutta larghezza.
+- Risolta l'ambiguità visiva della prima implementazione, in cui i due tab inattivi risultavano graficamente uguali alle schede degli stadi sottostanti.

@@ -51,22 +51,266 @@
     <section class="principles-section" aria-labelledby="principles-title">
       <p class="eyebrow">Tre prospettive</p>
       <h2 id="principles-title">Leggere uno stadio</h2>
-      <div class="principles-grid">
-        <article class="principle-card">
+      <div class="principles-grid" role="tablist" aria-label="Prospettive per leggere uno stadio">
+        <button class="principle-card" id="perspective-tab-city" type="button" role="tab" aria-selected="true" aria-controls="perspective-panel-city" tabindex="0">
           <span class="card-number">01</span>
-          <h3>La città</h3>
-          <p>La posizione, i collegamenti e il rapporto con i quartieri rivelano come lo stadio entra nella vita quotidiana.</p>
-        </article>
-        <article class="principle-card">
+          <span class="principle-card-title">La città</span>
+          <span class="principle-card-intro">La posizione, i collegamenti e il rapporto con i quartieri rivelano come lo stadio entra nella vita quotidiana.</span>
+          <span class="principle-action"><span class="principle-action-label">Visualizzata</span><span aria-hidden="true">↓</span></span>
+        </button>
+        <button class="principle-card" id="perspective-tab-structure" type="button" role="tab" aria-selected="false" aria-controls="perspective-panel-structure" tabindex="-1">
           <span class="card-number">02</span>
-          <h3>La struttura</h3>
-          <p>Gradinate, copertura e materiali raccontano le tecniche costruttive e le ambizioni di ogni epoca.</p>
-        </article>
-        <article class="principle-card">
+          <span class="principle-card-title">La struttura</span>
+          <span class="principle-card-intro">Gradinate, copertura e materiali raccontano le tecniche costruttive e le ambizioni di ogni epoca.</span>
+          <span class="principle-action"><span class="principle-action-label">Esplora</span><span aria-hidden="true">↓</span></span>
+        </button>
+        <button class="principle-card" id="perspective-tab-people" type="button" role="tab" aria-selected="false" aria-controls="perspective-panel-people" tabindex="-1">
           <span class="card-number">03</span>
-          <h3>Le persone</h3>
-          <p>Riti, cori e ricordi fanno di un impianto sportivo un luogo condiviso, riconoscibile e vissuto.</p>
-        </article>
+          <span class="principle-card-title">Le persone</span>
+          <span class="principle-card-intro">Riti, cori e ricordi fanno di un impianto sportivo un luogo condiviso, riconoscibile e vissuto.</span>
+          <span class="principle-action"><span class="principle-action-label">Esplora</span><span aria-hidden="true">↓</span></span>
+        </button>
+      </div>
+      <div class="perspective-panels">
+        <section class="perspective-panel" id="perspective-panel-city" role="tabpanel" aria-labelledby="perspective-tab-city" tabindex="0">
+          <p class="perspective-panel-heading"><span>Prospettiva selezionata</span><span aria-hidden="true">·</span><strong>La città</strong></p>
+          <div class="perspective-cards-grid">
+            <article class="perspective-card">
+              <h3>Anfield</h3>
+              <p>Sorge nel quartiere di Anfield (da cui prende il nome, termine legato a un terreno in pendenza). È raggiungibile con il bus Soccerbus dalla stazione Merseyrail di Sandhills, con linee dedicate dal centro vicino a Lime Street Station e da Queen Square/Liverpool ONE, e dal servizio 968 da Bootle.</p>
+              <div class="perspective-sources">
+                <a href="https://www.liverpoolfc.com/anfield/getting-anfield" target="_blank" rel="noopener noreferrer">Fonte: Liverpool FC</a>
+              </div>
+            </article>
+            <article class="perspective-card">
+              <h3>Camp Nou</h3>
+              <p>Situato nel quartiere di Les Corts, è collegato da numerose fermate della metropolitana: L3 (Palau Reial, Les Corts, Zona Universitària, Maria Cristina), L5 (Collblanc, Badal, Ernest Lluch), L9S/L10 (Collblanc) e L9S (Zona Universitària). Il piano Espai Barça integra lo stadio nel quartiere con fino a 25 ettari di aree pedonali verdi.</p>
+              <div class="perspective-sources">
+                <a href="https://www.fcbarcelona.com/en/news/4541386/metro" target="_blank" rel="noopener noreferrer">Fonte: FC Barcelona (Metro)</a>
+                <a href="https://espaibarca.fcbarcelona.com/en/spaces/future-spotify-camp-nou" target="_blank" rel="noopener noreferrer">Fonte: Espai Barça</a>
+              </div>
+            </article>
+            <article class="perspective-card">
+              <h3>Estadio Santiago Bernabéu</h3>
+              <p>Occupa l'isolato nel distretto di Chamartín delimitato dal Paseo de la Castellana e dalle vie Concha Espina, Padre Damián e Rafael Salgado, servito direttamente dall'omonima fermata della metropolitana Santiago Bernabéu.</p>
+              <div class="perspective-sources">
+                <a href="https://en.wikipedia.org/wiki/Bernab%C3%A9u_(stadium)" target="_blank" rel="noopener noreferrer">Fonte: Wikipedia (EN)</a>
+              </div>
+            </article>
+            <article class="perspective-card">
+              <h3>Johan Cruijff ArenA</h3>
+              <p>Si trova nel quartiere di Amsterdam Zuidoost (Johan Cruijff Boulevard). È servita dalle stazioni Bijlmer ArenA, Strandvliet ArenA (linea metro 54 dalla Stazione Centrale in circa 15 minuti) e NS Duivendrecht, oltre che da parcheggi dedicati alle biciclette.</p>
+              <div class="perspective-sources">
+                <a href="https://english.ajax.nl/fans/your-trip-and-transport" target="_blank" rel="noopener noreferrer">Fonte: AFC Ajax</a>
+              </div>
+            </article>
+            <article class="perspective-card">
+              <h3>Old Trafford</h3>
+              <p>Situato a Stretford (area di Trafford), vicino al Bridgewater Canal e a circa 800 metri dallo storico campo di cricket omonimo, è direttamente servito dalle fermate del tram Metrolink Wharfside e Old Trafford.</p>
+              <div class="perspective-sources">
+                <a href="https://en.wikipedia.org/wiki/Old_Trafford" target="_blank" rel="noopener noreferrer">Fonte: Wikipedia (EN)</a>
+              </div>
+            </article>
+            <article class="perspective-card">
+              <h3>Signal Iduna Park (Westfalenstadion)</h3>
+              <p>Situato nell'area di Westfalenhallen a Dortmund, è collegato dalle fermate U-Bahn Theodor-Fliedner-Heim (U42) e Westfalenhallen (U46), da linee ferroviarie regionali (tra cui la RB 59) e da oltre 10.000 posti auto perimetrali. Il biglietto delle partite include l'accesso ai mezzi locali DSW21 (con titolo separato per i biglietti digitali).</p>
+              <div class="perspective-sources">
+                <a href="https://www.bvb.de/de/de/signal-iduna-park/stadionbesuch/anreise.html" target="_blank" rel="noopener noreferrer">Fonte: Borussia Dortmund (BVB)</a>
+              </div>
+            </article>
+            <article class="perspective-card">
+              <h3>Stadio Giuseppe Meazza (San Siro)</h3>
+              <p>Sorge nel quartiere milanese di San Siro (Piazzale Angelo Moratti). È raggiungibile con la linea metropolitana M5 lilla (fermata San Siro Stadio), il tram 16 (capolinea Piazzale Axum) e la linea bus 49 (Via Harar).</p>
+              <div class="perspective-sources">
+                <a href="https://www.inter.it/it/club/stadio-giuseppe-meazza" target="_blank" rel="noopener noreferrer">Fonte: Inter.it</a>
+              </div>
+            </article>
+            <article class="perspective-card">
+              <h3>Stadio Luigi Ferraris</h3>
+              <p>Incastonato tra i palazzi e le colline del quartiere di Marassi, lungo il torrente Bisagno, è un raro esempio di impianto integrato in un tessuto urbano denso. Si trova a circa 1 km dalla stazione di Genova Brignole e dall'uscita autostradale Genova Est (4 km da Genova Piazza Principe).</p>
+              <div class="perspective-sources">
+                <a href="https://it.wikipedia.org/wiki/Stadio_Luigi_Ferraris" target="_blank" rel="noopener noreferrer">Fonte: Wikipedia (IT)</a>
+                <a href="https://www.artribune.com/progettazione/architettura/2025/06/storia-futuro-stadio-luigi-ferraris-genova/" target="_blank" rel="noopener noreferrer">Fonte: Artribune</a>
+              </div>
+            </article>
+            <article class="perspective-card">
+              <h3>Stadio Olimpico</h3>
+              <p>Sorge nel complesso sportivo del Foro Italico (Viale dei Gladiatori), ai piedi di Monte Mario nel quartiere Della Vittoria. Uno dei percorsi pubblici più usati è la metro A fino a Flaminio, seguita dal tram 2 fino al capolinea di Piazza Mancini e dall'attraversamento a piedi di Ponte Duca d'Aosta.</p>
+              <div class="perspective-sources">
+                <a href="https://it.wikipedia.org/wiki/Stadio_Olimpico_(Roma)" target="_blank" rel="noopener noreferrer">Fonte: Wikipedia (IT)</a>
+                <a href="https://www.theromanempire.it/2026/09/08/come-arrivare-stadio-olimpico-roma/" target="_blank" rel="noopener noreferrer">Fonte: The Roman Empire</a>
+              </div>
+            </article>
+            <article class="perspective-card">
+              <h3>Wembley Stadium</h3>
+              <p>Situato nel distretto londinese di Brent (area inclusa nella zona ULEZ), è servito da tre stazioni: Wembley Park (Jubilee e Metropolitan), Wembley Stadium (Chiltern Railways) e Wembley Central (Bakerloo, Overground e linee ferroviarie), oltre a numerosi bus urbani e parcheggi per biciclette.</p>
+              <div class="perspective-sources">
+                <a href="https://www.wembleystadium.com/plan-your-visit/getting-to-wembley" target="_blank" rel="noopener noreferrer">Fonte: Wembley Stadium</a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="perspective-panel" id="perspective-panel-structure" role="tabpanel" aria-labelledby="perspective-tab-structure" tabindex="0" hidden>
+          <p class="perspective-panel-heading"><span>Prospettiva selezionata</span><span aria-hidden="true">·</span><strong>La struttura</strong></p>
+          <div class="perspective-cards-grid">
+            <article class="perspective-card">
+              <h3>Anfield</h3>
+              <p>Articolato in quattro tribune: Spion Kop (ricostruita nel 1994 a un solo anello interamente con posti a sedere), Main Stand (ristrutturata e ampliata nel 2016 conservando la parte inferiore del 1906), Sir Kenny Dalglish Stand e Anfield Road Stand (ampliata tra il 2023 e il 2024). All'esterno spiccano gli ingressi monumentali Shankly Gates e Paisley Gateway.</p>
+              <div class="perspective-sources">
+                <a href="https://en.wikipedia.org/wiki/Anfield" target="_blank" rel="noopener noreferrer">Fonte: Wikipedia (EN)</a>
+              </div>
+            </article>
+            <article class="perspective-card">
+              <h3>Camp Nou</h3>
+              <p>Protagonista del progetto Espai Barça firmato dallo studio giapponese Nikken Sekkei, punta a un carattere mediterraneo aperto con ampie terrazze, un nuovo terzo anello e un doppio anello VIP intermedio. Il progetto prevede una copertura tesa a cavi da circa 48.000 m² sopra tutte le tribune.</p>
+              <div class="perspective-sources">
+                <a href="https://espaibarca.fcbarcelona.com/en/spaces/future-spotify-camp-nou" target="_blank" rel="noopener noreferrer">Fonte: Espai Barça</a>
+              </div>
+            </article>
+            <article class="perspective-card">
+              <h3>Estadio Santiago Bernabéu</h3>
+              <p>Dopo la profonda ristrutturazione tra il 2019 e il 2024 dispone di facciata rinnovata, tetto retrattile, terreno di gioco retrattile e maxi-schermo video Halo a 360 gradi, soluzioni che consentono di ospitare grandi eventi al coperto o all'aperto tutto l'anno.</p>
+              <div class="perspective-sources">
+                <a href="https://bernabeu.realmadrid.com/en-US/corporate-events/terreno-de-juego" target="_blank" rel="noopener noreferrer">Fonte: Real Madrid</a>
+                <a href="https://en.wikipedia.org/wiki/Bernab%C3%A9u_(stadium)" target="_blank" rel="noopener noreferrer">Fonte: Wikipedia (EN)</a>
+              </div>
+            </article>
+            <article class="perspective-card">
+              <h3>Johan Cruijff ArenA</h3>
+              <p>Progettata con copertura retrattile sopra un manto in erba ibrida (PlayMaster), è stata oggetto tra il 2017 e il 2020 di un rinnovamento strutturale che ha interessato in particolare la facciata orientale in vista di Euro 2020.</p>
+              <div class="perspective-sources">
+                <a href="https://en.wikipedia.org/wiki/Johan_Cruyff_Arena" target="_blank" rel="noopener noreferrer">Fonte: Wikipedia (EN)</a>
+              </div>
+            </article>
+            <article class="perspective-card">
+              <h3>Old Trafford</h3>
+              <p>Quattro tribune coperte con copertura a sbalzo (Sir Alex Ferguson, East, Sir Bobby Charlton — a un solo anello per vincoli costruttivi — e West Stand/Stretford End). Il tunnel centrale è l'unica parte superstite del 1910 dopo i bombardamenti bellici; sotto il prato corrono 37 km di tubazioni riscaldanti e il centro è rialzato per il drenaggio.</p>
+              <div class="perspective-sources">
+                <a href="https://en.wikipedia.org/wiki/Old_Trafford" target="_blank" rel="noopener noreferrer">Fonte: Wikipedia (EN)</a>
+                <a href="https://en.wikipedia.org/wiki/Stretford_End" target="_blank" rel="noopener noreferrer">Fonte: Wikipedia (Stretford End)</a>
+              </div>
+            </article>
+            <article class="perspective-card">
+              <h3>Signal Iduna Park (Westfalenstadion)</h3>
+              <p>Riconoscibile dallo skyline con gli otto piloni esterni gialli in acciaio alti 62 metri installati nel 2003 (al posto dei precedenti sostegni interni). Gli angoli chiusi racchiudono la celebre Südtribüne, ampliata nel 1999 a 24.454 posti in piedi — la più grande d'Europa.</p>
+              <div class="perspective-sources">
+                <a href="https://www.bvb.de/de/en/news/news-overview/news.html/eng/News/Overview/Higher-wider-further-the-expansion-of-the-stadium-in-pictures.html" target="_blank" rel="noopener noreferrer">Fonte: Borussia Dortmund (BVB)</a>
+              </div>
+            </article>
+            <article class="perspective-card">
+              <h3>Stadio Giuseppe Meazza (San Siro)</h3>
+              <p>Nato con uno sviluppo su tre anelli: al nucleo originario del 1926 si aggiunsero nel 1955 il secondo anello con le diciannove rampe elicoidali esterne e per Italia '90 il terzo anello sorretto da undici torri cilindriche e la caratteristica copertura a travi reticolari rosse.</p>
+              <div class="perspective-sources">
+                <a href="https://sansiromilano.com/calcio-stadio-san-siro" target="_blank" rel="noopener noreferrer">Fonte: San Siro Milano</a>
+                <a href="https://it.wikipedia.org/wiki/Stadio_Giuseppe_Meazza" target="_blank" rel="noopener noreferrer">Fonte: Wikipedia (IT)</a>
+              </div>
+            </article>
+            <article class="perspective-card">
+              <h3>Stadio Luigi Ferraris</h3>
+              <p>Sintesi tra architettura industriale e richiami storici sul modello inglese con tribune verticali ravvicinate al campo. Ricostruito in forme moderne a partire dall'impianto del 1911 (ampliamento del 1933 e rinnovamento per i Mondiali 1990), integra la struttura nel tessuto storico di Marassi.</p>
+              <div class="perspective-sources">
+                <a href="https://www.artribune.com/progettazione/architettura/2025/06/storia-futuro-stadio-luigi-ferraris-genova/" target="_blank" rel="noopener noreferrer">Fonte: Artribune</a>
+                <a href="https://it.wikipedia.org/wiki/Stadio_Luigi_Ferraris" target="_blank" rel="noopener noreferrer">Fonte: Wikipedia (IT)</a>
+              </div>
+            </article>
+            <article class="perspective-card">
+              <h3>Stadio Olimpico</h3>
+              <p>Ricostruito negli anni '50 in cemento armato rivestito in travertino con il campo ribassato rispetto al livello stradale per non sovrastare lo skyline del Foro Italico. Per Italia '90 fu aggiunto un anello reticolare esterno a 29 metri di altezza su 16 piloni (12 in acciaio e 4 in cemento) che sostiene su funi la copertura da 50.000 m² in fibra di vetro spalmata in PTFE.</p>
+              <div class="perspective-sources">
+                <a href="https://en.wikipedia.org/wiki/Stadio_Olimpico" target="_blank" rel="noopener noreferrer">Fonte: Wikipedia (EN)</a>
+                <a href="https://www.majowiecki.com/s5e79d6ff" target="_blank" rel="noopener noreferrer">Fonte: Studio Majowiecki</a>
+              </div>
+            </article>
+            <article class="perspective-card">
+              <h3>Wembley Stadium</h3>
+              <p>Ricostruito tra il 2003 e il 2007 utilizzando 90.000 m³ di calcestruzzo e 23.000 tonnellate di acciaio. La copertura parzialmente retrattile da 40.000 m² è sostenuta dall'iconico arco alto 133 metri con una luce di 315 metri, la più lunga struttura di copertura a campata unica al mondo.</p>
+              <div class="perspective-sources">
+                <a href="https://en.wikipedia.org/wiki/Wembley_Stadium" target="_blank" rel="noopener noreferrer">Fonte: Wembley Stadium (EN Wikipedia)</a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="perspective-panel" id="perspective-panel-people" role="tabpanel" aria-labelledby="perspective-tab-people" tabindex="0" hidden>
+          <p class="perspective-panel-heading"><span>Prospettiva selezionata</span><span aria-hidden="true">·</span><strong>Le persone</strong></p>
+          <div class="perspective-cards-grid">
+            <article class="perspective-card">
+              <h3>Anfield</h3>
+              <p>Casa del Liverpool FC dal 1892 (dopo gli anni iniziali dell'Everton tra 1884 e 1892) e in passato teatro anche di partite della nazionale inglese. Il suo cuore emotivo è la tribuna Spion Kop, affiancata da luoghi simbolici per la comunità come i cancelli dedicati a Bill Shankly (con la frase "You'll Never Walk Alone") e Bob Paisley.</p>
+              <div class="perspective-sources">
+                <a href="https://en.wikipedia.org/wiki/Anfield" target="_blank" rel="noopener noreferrer">Fonte: Wikipedia (EN)</a>
+                <a href="https://it.wikipedia.org/wiki/Anfield" target="_blank" rel="noopener noreferrer">Fonte: Wikipedia (IT)</a>
+              </div>
+            </article>
+            <article class="perspective-card">
+              <h3>Camp Nou</h3>
+              <p>Di proprietà e casa della prima squadra del Futbol Club Barcelona dal 1957, accoglie tifosi e visitatori anche oltre le partite grazie al museo del club (oltre 3.500 m²). Ha ospitato grandi appuntamenti internazionali — tra cui Mondiali 1982, Olimpiadi 1992 e finali europee — oltre a grandi concerti come le tappe degli U2.</p>
+              <div class="perspective-sources">
+                <a href="https://it.wikipedia.org/wiki/Camp_Nou" target="_blank" rel="noopener noreferrer">Fonte: Wikipedia (IT)</a>
+              </div>
+            </article>
+            <article class="perspective-card">
+              <h3>Estadio Santiago Bernabéu</h3>
+              <p>Casa del Real Madrid dal 1947 e sede di partite selezionate della nazionale spagnola. Oltre al calcio (inclusa la finale di Coppa Libertadores 2018), l'impianto accoglie grandi eventi extra-calcistici: gare NFL International Series (dal novembre 2025), eventi culturali e religiosi e iniziative come il campo in terra battuta temporaneo per gli allenamenti del Mutua Madrid Open 2026.</p>
+              <div class="perspective-sources">
+                <a href="https://en.wikipedia.org/wiki/Bernab%C3%A9u_(stadium)" target="_blank" rel="noopener noreferrer">Fonte: Wikipedia (EN)</a>
+              </div>
+            </article>
+            <article class="perspective-card">
+              <h3>Johan Cruijff ArenA</h3>
+              <p>Casa dell'AFC Ajax (prima squadra maschile e gare selezionate della femminile) e sede di numerosi incontri della nazionale olandese. Oltre al calcio — e al passato con il football americano degli Amsterdam Admirals (1997-2007) — ospita regolarmente grandi concerti musicali internazionali.</p>
+              <div class="perspective-sources">
+                <a href="https://en.wikipedia.org/wiki/Johan_Cruyff_Arena" target="_blank" rel="noopener noreferrer">Fonte: Wikipedia (EN)</a>
+              </div>
+            </article>
+            <article class="perspective-card">
+              <h3>Old Trafford</h3>
+              <p>Casa del Manchester United dal 1910 (inclusi incontri selezionati della squadra femminile), con il tifo più caldo storicamente legato alla Stretford End (West Stand). Ospita inoltre dal 1987 la finale annuale di Super League di rugby league, quattro edizioni della Coppa del Mondo di rugby league e le partite benefiche di Soccer Aid.</p>
+              <div class="perspective-sources">
+                <a href="https://en.wikipedia.org/wiki/Old_Trafford" target="_blank" rel="noopener noreferrer">Fonte: Wikipedia (EN)</a>
+                <a href="https://en.wikipedia.org/wiki/Stretford_End" target="_blank" rel="noopener noreferrer">Fonte: Wikipedia (Stretford End)</a>
+              </div>
+            </article>
+            <article class="perspective-card">
+              <h3>Signal Iduna Park (Westfalenstadion)</h3>
+              <p>Casa del Borussia Dortmund (e per gare selezionate della seconda squadra), celebre per la cultura popolare della "Gelbe Wand" (il Muro Giallo) sulla Südtribüne, dove una marea di bandiere e cori gialloneri trasforma ogni partita casalinga in un rito collettivo. Dal 2008 ospita anche il museo societario Borusseum.</p>
+              <div class="perspective-sources">
+                <a href="https://www.bvb.de/de/de/signal-iduna-park/suedtribuene.html" target="_blank" rel="noopener noreferrer">Fonte: Borussia Dortmund (Südtribüne)</a>
+                <a href="https://en.wikipedia.org/wiki/Westfalenstadion" target="_blank" rel="noopener noreferrer">Fonte: Wikipedia (EN)</a>
+              </div>
+            </article>
+            <article class="perspective-card">
+              <h3>Stadio Giuseppe Meazza (San Siro)</h3>
+              <p>Simbolo sportivo condiviso dalle due squadre milanesi — AC Milan (con la Curva Sud) e Inter (con la Curva Nord) — e intitolato nel 1980 al campione del mondo Giuseppe Meazza. Per la città resta universalmente "San Siro", la "Scala del calcio", con l'accesso integrato al Museum &amp; Tour dedicato alla storia di entrambi i club.</p>
+              <div class="perspective-sources">
+                <a href="https://www.acmilan.com/it/club/le-sedi/san-siro" target="_blank" rel="noopener noreferrer">Fonte: AC Milan</a>
+                <a href="https://sansiromilano.com/calcio-stadio-san-siro" target="_blank" rel="noopener noreferrer">Fonte: San Siro Milano</a>
+              </div>
+            </article>
+            <article class="perspective-card">
+              <h3>Stadio Luigi Ferraris</h3>
+              <p>Teatro storico del derby genovese tra Genoa CFC e UC Sampdoria. La Gradinata Nord rappresenta dal 1933 il cuore del tifo genoano e custodisce il legame con la memoria del club, inclusa la sepoltura simbolica della medaglia al valor militare del capitano Luigi Ferraris.</p>
+              <div class="perspective-sources">
+                <a href="https://it.wikipedia.org/wiki/Stadio_Luigi_Ferraris" target="_blank" rel="noopener noreferrer">Fonte: Wikipedia (IT)</a>
+              </div>
+            </article>
+            <article class="perspective-card">
+              <h3>Stadio Olimpico</h3>
+              <p>Impianto condiviso dalle due società calcistiche della capitale, AS Roma (Curva Sud) e SS Lazio (Curva Nord), oltre che casa storica della nazionale italiana di rugby, protagonista al Foro Italico tra test match e Sei Nazioni (46 partite complessive tra il 1954 e il 2026).</p>
+              <div class="perspective-sources">
+                <a href="https://it.wikipedia.org/wiki/Stadio_Olimpico_(Roma)" target="_blank" rel="noopener noreferrer">Fonte: Wikipedia (IT)</a>
+              </div>
+            </article>
+            <article class="perspective-card">
+              <h3>Wembley Stadium</h3>
+              <p>Casa della nazionale inglese di calcio e sede fissa degli appuntamenti nazionali più sentiti: finali di FA Cup (maschile e femminile), EFL Cup, Community Shield e finali di rugby league (Challenge Cup). Accoglie anche le partite NFL London Games e grandi concerti internazionali.</p>
+              <div class="perspective-sources">
+                <a href="https://en.wikipedia.org/wiki/Wembley_Stadium" target="_blank" rel="noopener noreferrer">Fonte: Wikipedia (EN)</a>
+              </div>
+            </article>
+          </div>
+        </section>
       </div>
     </section>
   </main>
@@ -75,5 +319,6 @@
     <a class="footer-brand" href="index.html">Tempio del Calcio</a>
     <span>Un viaggio tra gli stadi d'Europa</span>
   </footer>
+  <script src="js/prospettive.js"></script>
 </body>
 </html>

@@ -573,32 +573,174 @@ h3 {
 .principles-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
   gap: 18px;
   margin-top: 34px;
 }
 
 .principle-card {
+  position: relative;
+  display: flex;
+  width: 100%;
   min-width: 0;
   min-height: 225px;
+  flex-direction: column;
   padding: 25px;
-  border: 1px solid var(--line);
+  color: var(--muted);
+  background: #FFFFFF;
+  border: 1.5px solid var(--line);
+  border-bottom: 3px solid var(--field);
+  box-shadow: 0 3px 12px var(--line);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: color 180ms ease, background-color 180ms ease, border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+}
+
+.principle-card:not([aria-selected="true"]):hover,
+.principle-card:not([aria-selected="true"]):focus-visible {
+  border-color: var(--field);
+  box-shadow: 0 8px 20px var(--line);
+  transform: translateY(-3px);
+}
+
+.principle-card[aria-selected="true"] {
+  color: var(--paper);
+  background: var(--field);
+  border-color: var(--field);
+}
+
+.principle-card[aria-selected="true"]::after {
+  position: absolute;
+  bottom: -12px;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-top: 10px solid var(--field);
+  border-right: 10px solid transparent;
+  border-left: 10px solid transparent;
+  content: "";
+  transform: translateX(-50%);
+}
+
+.principle-card[aria-selected="true"]:focus-visible {
+  outline-color: var(--paper);
 }
 
 .card-number {
+  display: block;
   color: var(--brass-dark);
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.12em;
 }
 
-.principle-card h3 {
+.principle-card[aria-selected="true"] .card-number {
+  color: var(--paper);
+}
+
+.principle-card-title {
+  display: block;
   margin: 29px 0 10px;
   color: var(--field);
   font-size: 24px;
   font-weight: 600;
 }
 
-.principle-card p,
+.principle-card[aria-selected="true"] .principle-card-title,
+.principle-card[aria-selected="true"] .principle-card-intro {
+  color: var(--paper);
+}
+
+.principle-card-intro {
+  display: block;
+  margin-bottom: 18px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.principle-action {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: auto;
+  color: var(--field);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.principle-card[aria-selected="true"] .principle-action {
+  color: var(--paper);
+}
+
+.perspective-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 0 28px;
+}
+
+.perspective-panel-heading {
+  display: flex;
+  align-items: baseline;
+  gap: 9px;
+  margin: 40px 0 22px;
+  padding-top: 15px;
+  color: var(--muted);
+  border-top: 1px solid var(--line);
+  font-size: 11px;
+  letter-spacing: 0.13em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.perspective-panel-heading strong {
+  color: var(--field);
+  font-weight: 700;
+}
+
+.perspective-card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  padding: 26px 8px 34px;
+  background: transparent;
+  border: 0;
+  border-top: 1px solid var(--line);
+  box-shadow: none;
+  cursor: default;
+}
+
+.perspective-card h3 {
+  margin: 0;
+  color: var(--field);
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.perspective-card p {
+  margin: 12px 0 24px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.perspective-sources {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: auto;
+}
+
+.perspective-sources a {
+  color: var(--field);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
 .sources-section > p:not(.eyebrow):not(.source-note) {
   margin-bottom: 0;
   color: var(--muted);
@@ -847,6 +989,10 @@ h3 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  .perspective-cards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .home-hero {
     grid-template-columns: minmax(0, 1fr);
     gap: 30px;
@@ -1021,12 +1167,16 @@ h3 {
     margin-top: 25px;
   }
 
+  .perspective-cards-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
   .principle-card {
     min-height: 0;
     padding: 20px;
   }
 
-  .principle-card h3 {
+  .principle-card-title {
     margin-top: 18px;
   }
 
@@ -1052,5 +1202,14 @@ h3 {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+
+  .principle-card {
+    transition: none;
+  }
+
+  .principle-card:not([aria-selected="true"]):hover,
+  .principle-card:not([aria-selected="true"]):focus-visible {
+    transform: none;
   }
 }
