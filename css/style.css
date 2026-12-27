@@ -208,6 +208,18 @@ h3 {
   text-transform: uppercase;
 }
 
+.hero-note a {
+  color: inherit;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.hero-note a:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
 .catalog-section {
   padding: 74px 0 92px;
 }

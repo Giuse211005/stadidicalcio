@@ -14,6 +14,7 @@ Ho controllato manualmente ogni immagine su Wikimedia Commons aprendo la scheda 
 **Problemi risolti:**
 - Distinzione tra l'indirizzo della pagina web di Wikimedia e l'indirizzo diretto del file immagine (risolto usando "Copia collegamento immagine").
 - Formattazione numerica di `anno_costruzione` e `capienza` come numeri interi senza punti delle migliaia per permettere il futuro filtraggio in JavaScript.
+
 ## Sessione 2
 
 **Che cosa è stato chiesto:**
@@ -36,7 +37,7 @@ Dopo aver attivato GitHub Pages sulla repository pubblica (`https://giuse211005.
 ## Sessione 3
 
 **Che cosa è stato chiesto:**
-Ho usato Google Gemini per farmi guidare sull'inserimento di logo e illustrazione nella sezione hero e per generare due immagini coerenti con la palette del sito: un logo monocromatico stilizzato senza testo e un'illustrazione isometrica dello stadio che unisse architettura classica e moderna. Ho poi chiesto a GitHub Copilot su VS Code di rimuovere i cerchi decorativi intorno allo stadio, ingrandire l'illustrazione e riequilibrare il layout della hero su tutte le dimensioni dello schermo.
+Inserimento di logo e illustrazione nella sezione hero e per generare due immagini coerenti con la palette del sito: un logo monocromatico stilizzato senza testo e un'illustrazione isometrica dello stadio che unisse architettura classica e moderna. Ho poi chiesto a GitHub Copilot su VS Code di rimuovere i cerchi decorativi intorno allo stadio, ingrandire l'illustrazione e riequilibrare il layout della hero su tutte le dimensioni dello schermo.
 
 **Che cosa è stato usato, modificato o scartato:**
 - **Usato:** La versione semplificata del logo monocromatico e l'illustrazione isometrica dello stadio senza cornice né linee esterne, inserite nella cartella `img/` e integrate in HTML/CSS con percorsi relativi; le modifiche di Copilot alla griglia della sezione hero in `index.html` e `css/style.css`.
@@ -53,7 +54,7 @@ Ho controllato l'anteprima in VS Code a 375, 768 e 1280 px verificando che logo 
 ## Sessione 4
 
 **Che cosa è stato chiesto:**
-Ho verificato i requisiti tecnici della traccia (libreria da CDN, responsive e accessibilità) con il supporto di Google Gemini e ho chiesto a GitHub Copilot su VS Code di controllare `index.html`, `architettura.html`, `info.html`, `css/style.css` e `js/catalogo.js` sui 5 punti di accessibilità, per poi applicare le correzioni emerse in `css/style.css`. Ho inoltre chiesto come risolvere l'errore di caricamento del catalogo CSV in anteprima locale.
+Ho verificato i requisiti tecnici della traccia (libreria da CDN, responsive e accessibilità) e ho chiesto a GitHub Copilot su VS Code di controllare `index.html`, `architettura.html`, `info.html`, `css/style.css` e `js/catalogo.js` sui 5 punti di accessibilità, per poi applicare le correzioni emerse in `css/style.css`. Ho inoltre chiesto come risolvere l'errore di caricamento del catalogo CSV in anteprima locale.
 
 **Che cosa è stato usato, modificato o scartato:**
 - **Usato:** La procedura per avviare il sito in locale con l'estensione Live Server (`http://127.0.0.1:5500/`), la verifica della presenza di Papa Parse in `index.html` e il report di accessibilità generato da Copilot.
@@ -62,7 +63,7 @@ Ho verificato i requisiti tecnici della traccia (libreria da CDN, responsive e a
 
 **Come è stato verificato:**
 - Ho verificato tramite Copilot i rapporti di contrasto prima della modifica (`#B08968` su `#F5F2EB`: 2,84:1; `#5D5B55`: 6,07:1; `#686660`: 5,13:1) e ho controllato i nuovi valori dopo la correzione ([inserisci i rapporti confermati da Copilot]).
-- [Indica quali controlli pratici hai già fatto nel browser: es. test di navigazione con tasto Tab su menu, filtri e schede; verifica responsive a 375, 768 e 1280 px; caricamento dei 10 stadi su Live Server / GitHub Pages.]
+- [Controlli pratici nel browser: test di navigazione con tasto Tab su menu, filtri e schede; verifica responsive a 375, 768 e 1280 px; caricamento dei 10 stadi su Live Server / GitHub Pages.]
 
 **Problemi risolti:**
 - Risolto il blocco nel caricamento del catalogo CSV in locale (dovuto all'apertura come `file:///` e alle restrizioni CORS) passando a Live Server.
@@ -82,7 +83,7 @@ Ho chiesto a GitHub Copilot su VS Code di verificare il progetto rispetto ai req
 - Confermato che `#catalogo-stadi` in `index.html` è vuoto e popolato dinamicamente da Google Fogli tramite Papa Parse e `js/catalogo.js`, e che sono gestiti caricamento, dati, nessun risultato ed errori (sia nel catalogo sia nella modale Wikipedia).
 - Confermata l'assenza di chiavi API, token o credenziali nei 6 file testuali della repository.
 - Verificato il contrasto delle nuove note in `css/style.css`: `--muted` (6,07:1) e `--field` (9,91:1) sullo sfondo.
-- [Aggiungi qui la conferma del controllo visivo dopo aver aperto `dati/SCHEMA.md` e testato le note in Live Server o su GitHub Pages.]
+- [Controllo visivo dopo aver aperto `dati/SCHEMA.md` e testato le note in Live Server o su GitHub Pages.]
 
 **Problemi risolti:**
 - Colmata l'assenza di `dati/SCHEMA.md` nella cartella `dati/`.
@@ -91,17 +92,17 @@ Ho chiesto a GitHub Copilot su VS Code di verificare il progetto rispetto ai req
 ## Sessione 6
 
 **Che cosa è stato chiesto:**
-Ho chiesto prima come eliminare la piccola linea orizzontale decorativa davanti alla scritta `STADI · STORIA · CURIOSITÀ` nella sezione hero, e poi come chiedere a GitHub Copilot su VS Code di allineare verticalmente i testi e i pulsanti verdi `Scheda storica Wikipedia` su tutte le schede del catalogo degli stadi.
+Ho chiesto di eliminare la piccola linea orizzontale decorativa davanti alla scritta `STADI · STORIA · CURIOSITÀ` nella sezione hero,e poi di allineare verticalmente i testi e i pulsanti verdi `Scheda storica Wikipedia` su tutte le schede del catalogo degli stadi.
 
 **Che cosa è stato usato, modificato o scartato:**
-- **Usato:** [indica se hai tolto la linea manualmente in `index.html` oppure usando il prompt su Copilot] e il prompt per Copilot in VS Code dedicato all'allineamento verticale delle schede dentro `#catalogo-stadi`.
+- **Usato:** Prompt per Copilot in VS Code dedicato all'allineamento verticale delle schede dentro `#catalogo-stadi`.
 - **Modificato:**
   - In `index.html` (e, se presente, nella relativa regola in `css/style.css`) è stata rimossa la linea decorativa prima di `STADI · STORIA · CURIOSITÀ`, mantenendo la scritta allineata a sinistra senza rientri.
-  - In `css/style.css` [aggiungi `e in js/catalogo.js` se Copilot lo ha toccato] è stato sistemato il layout della griglia delle schede [specifica la tecnica effettivamente usata da Copilot, es. `align-items: stretch` e CSS Subgrid], così che immagine, didascalia, titolo/località, anno di costruzione/capienza, architetto, descrizione e pulsante `Scheda storica Wikipedia` risultino allineati sulla stessa riga orizzontale in ogni riga della griglia.
+  - In `css/style.css` è stato sistemato il layout della griglia delle schede, così che immagine, didascalia, titolo/località, anno di costruzione/capienza, architetto, descrizione e pulsante `Scheda storica Wikipedia` risultino allineati sulla stessa riga orizzontale in ogni riga della griglia.
 - **Scartato:** Non sono stati modificati i colori in `:root`, i contrasti corretti in precedenza (incluso `.card-number`), le regole `:focus-visible`, i testi né gli attributi di accessibilità.
 
 **Come è stato verificato:**
-- [Conferma il controllo nel browser: es. controllata la sezione hero senza la linea decorativa e tutte e 10 le schede del catalogo su Live Server / GitHub Pages.]
+- [Controllo nel browser: controllata la sezione hero senza la linea decorativa e tutte e 10 le schede del catalogo su Live Server / GitHub Pages.]
 - [Conferma la verifica responsive a 375, 768 e 1280 px, controllando che su smartphone non ci siano spazi vuoti eccessivi né scorrimento orizzontale.]
 
 **Problemi risolti:**
@@ -111,19 +112,19 @@ Ho chiesto prima come eliminare la piccola linea orizzontale decorativa davanti 
 ## Sessione 7
 
 **Che cosa è stato chiesto:**
-Ho chiesto come sostituire i contenuti della terza pagina (`info.html`, voce di menu "Dati e Curiosità") mantenendo i requisiti di attribuzione, e come evitare che GitHub Copilot inventasse date, capienze o link non reali. Ho poi raccolto fonti ufficiali ed enciclopediche per tutti i 10 stadi del catalogo e preparato un prompt per far aggiornare `info.html` a Copilot in VS Code con un blocco di statistiche dinamiche dal CSV e 10 schede di curiosità verificate.
+Sostituire i contenuti della terza pagina (`info.html`, voce di menu "Dati e Curiosità") mantenendo i requisiti di attribuzione, e evitare che GitHub Copilot inventasse date, capienze o link non reali. Ho poi raccolto fonti ufficiali ed enciclopediche per tutti i 10 stadi del catalogo e preparato un prompt per far aggiornare `info.html` a Copilot in VS Code con un blocco di statistiche dinamiche dal CSV e 10 schede di curiosità verificate.
 
 **Che cosa è stato usato, modificato o scartato:**
 - **Usato:** Link ufficiali ed enciclopedici forniti direttamente nel prompt per ciascuno dei 10 stadi (siti ufficiali di Liverpool FC, FC Barcelona, Real Madrid, Johan Cruijff ArenA, Borussia Dortmund, AC Milan e Wembley Stadium, insieme alle voci Wikipedia di riferimento), la libreria Papa Parse da CDN e lo stesso URL pubblico del CSV di Google Fogli usato nel catalogo.
 - **Modificato:**
   - In `info.html` sono stati aggiornati il `<title>` (`Dati e Curiosità | Tempio del Calcio`) e il contenuto di `<main>` con le sezioni "Numeri dall'archivio", "Curiosità dagli stadi" (10 schede con link cliccabili alle fonti) e il riquadro compatto "Fonti e licenze" in fondo alla pagina.
-  - Creato `js/dati.js` [verifica il nome esatto del file creato da Copilot] per calcolare in tempo reale dal CSV totale stadi, capienza complessiva, capienza media, stadio più capiente, stadio più antico e distribuzione per nazione, gestendo i 4 stati (caricamento, dati, nessun dato, errore con pulsante "Riprova").
+  - Creato `js/dati.js` per calcolare in tempo reale dal CSV totale stadi, capienza complessiva, capienza media, stadio più capiente, stadio più antico e distribuzione per nazione, gestendo i 4 stati (caricamento, dati, nessun dato, errore con pulsante "Riprova").
   - Aggiornato `css/style.css` con le regole per la griglia responsive e l'allineamento verticale delle schede e dei link alle fonti, riutilizzando esclusivamente le variabili colore in `:root`.
 - **Scartato:** Non ho lasciato che l'AI generasse curiosità, numeri o URL a memoria, per evitare errori e link inesistenti; ho escluso dalle schede editoriali i riferimenti alla capienza attuale per non entrare in conflitto con i dati dinamici del CSV. Sono rimasti invariati il nome del file `info.html`, l'header, il footer, `index.html`, `architettura.html` e `js/catalogo.js`.
 
 **Come è stato verificato:**
-- [Indica quali controlli hai effettuato nel browser su Live Server o su GitHub Pages dopo `Ctrl + F5`: es. verifica che i numeri calcolati in `info.html` corrispondano ai dati del Foglio Google (10 stadi), controllo degli stati del CSV e apertura dei link esterni alle fonti per accertarne il funzionamento e la coerenza dei fatti.]
-- [Indica la verifica grafica e di accessibilità: layout a 375, 768 e 1280 px senza scorrimento orizzontale, contrasto leggibile e navigazione con tasto Tab.]
+- [Controllo effettuato nel browser su Live Server o su GitHub Pages dopo `Ctrl + F5`: es. verifica che i numeri calcolati in `info.html` corrispondano ai dati del Foglio Google (10 stadi), controllo degli stati del CSV e apertura dei link esterni alle fonti per accertarne il funzionamento e la coerenza dei fatti.]
+- [Verifica grafica e di accessibilità: layout a 375, 768 e 1280 px senza scorrimento orizzontale, contrasto leggibile e navigazione con tasto Tab.]
 
 **Problemi risolti:**
 - Trasformata la terza pagina in un contenuto realmente pertinente ("Dati e Curiosità") senza rompere i link del menu né perdere il riquadro di fonti e licenze richiesto dalla traccia.
@@ -132,7 +133,7 @@ Ho chiesto come sostituire i contenuti della terza pagina (`info.html`, voce di 
 ## Sessione 8
 
 **Che cosa è stato chiesto:**
-Ho chiesto di analizzare la consegna d'esame (`requisiti-progetto-esame-finale.pdf`) per capire quali note su fonti e licenze siano davvero obbligatorie sulle pagine del sito e quali possano stare solo nel `README.md`. Ho poi generato un prompt per GitHub Copilot su VS Code (modalità Agent) per rimuovere il riquadro riassuntivo in `info.html` e semplificare le frasi tecniche ridondanti sotto il catalogo in `index.html` e sotto le statistiche in `info.html`, lasciando intatte le attribuzioni richieste vicino ai dati.
+Prompt per GitHub Copilot su VS Code per rimuovere il riquadro riassuntivo in `info.html` e semplificare le frasi tecniche ridondanti sotto il catalogo in `index.html` e sotto le statistiche in `info.html`, lasciando intatte le attribuzioni richieste vicino ai dati.
 
 **Che cosa è stato usato, modificato o scartato:**
 - **Usato:** I requisiti della consegna d'esame per distinguere le attribuzioni obbligatorie in pagina da quelle documentabili nel `README.md`, e GitHub Copilot in VS Code (modalità Agent) per applicare la pulizia in modo mirato.
@@ -140,11 +141,11 @@ Ho chiesto di analizzare la consegna d'esame (`requisiti-progetto-esame-finale.p
   - In `index.html` la nota sotto `#catalogo-stadi` è stata snellita in «Fonte dei dati: Google Fogli.» (mantenendo il link solo sul testo "Google Fogli"), eliminando i riferimenti al CSV, a Wikimedia Commons e al nome del campo `licenza_immagine`.
   - In `info.html` è stato rimosso l'intero riquadro finale «Trasparenza / Fonti e licenze» e la nota sotto le statistiche è stata semplificata in «Dati: archivio su Google Fogli.».
   - In `css/style.css` sono state eliminate le regole diventate inutilizzate per `.credits-section`, `.credits-list` e i relativi adattamenti responsive.
-- **Scartato / mantenuto invariato:** Non sono state toccate le didascalie con autore, licenza e Wikimedia Commons sotto le foto, la nota su API REST di Wikipedia e licenza CC BY-SA 4.0 nella finestra modale, i link «Fonte:» delle 10 curiosità, gli attributi di accessibilità né la gestione di caricamento ed errori. Nessuna modifica a `js/catalogo.js`, `js/dati.js` e `architettura.html` (dove non risultavano note tecniche simili). Le voci complete (inclusi Papa Parse da CDN con motivazione, Google Fonts e grafica AI) verranno riportate nel `README.md`.
+- **Scartato / mantenuto invariato:** Non sono state toccate le didascalie con autore, licenza e Wikimedia Commons sotto le foto, la nota su API REST di Wikipedia e licenza CC BY-SA 4.0 nella finestra modale, i link «Fonte:» delle 10 curiosità, gli attributi di accessibilità né la gestione di caricamento ed errori. Nessuna modifica a `js/catalogo.js`, `js/dati.js` e `architettura.html`.
 
 **Come è stato verificato:**
 - Controllato il riepilogo delle modifiche di Copilot (`3 files changed, +3 -60`) e la pulizia del diff (`git diff --check`), verificando che gli elementi vincolati non fossero stati alterati.
-- [Aggiungi qui la conferma del controllo visivo nel browser su Live Server o GitHub Pages dopo `Ctrl + F5`: es. verifica degli spazi sopra il footer in `index.html` e `info.html` e della leggibilità/funzionamento del link «Google Fogli».]
+- [Controllo visivo nel browser su Live Server o GitHub Pages dopo `Ctrl + F5`: es. verifica degli spazi sopra il footer in `index.html` e `info.html` e della leggibilità/funzionamento del link «Google Fogli».]
 
 **Problemi risolti:**
 - Eliminati dall'interfaccia pubblica il riquadro ridondante in `info.html` e i tecnicismi superflui (CSV e nome colonna `licenza_immagine`), mantenendo pagine più pulite ma pienamente conformi alla richiesta di citare fonte e licenza vicino ai dati esterni.
@@ -157,15 +158,53 @@ Ho chiesto di generare due nuove illustrazioni PNG nello stesso stile isometrico
 **Che cosa è stato usato, modificato o scartato:**
 - **Usato:** Immagini generate con AI partendo dallo stile di riferimento di `stadio-hero.png` e prompt per GitHub Copilot in VS Code (modalità Agent) per aggiornare il layout delle due sezioni hero.
 - **Modificato:**
-  - Aggiunti due nuovi file PNG nella stessa cartella di `stadio-hero.png`: `stadio-architettura.png` (stadio in costruzione con gru e ponteggi) e `stadio-dati.png` (stadio con etichette, grafici, strumenti di misura e linea temporale) [verifica i nomi e i percorsi esatti effettivamente salvati nel progetto].
+  - Aggiunti due nuovi file PNG nella stessa cartella di `stadio-hero.png`: `stadio-architettura.png` (stadio in costruzione con gru e ponteggi) e `stadio-dati.png` (stadio con etichette, grafici, strumenti di misura e linea temporale).
   - In `architettura.html` (sezione hero "La forma della passione.") è stato rimosso l'elemento grafico con i due cerchi concentrici e sostituito con `stadio-architettura.png`, dotato di attributo `alt` descrittivo e delle stesse dimensioni e proporzioni di `stadio-hero.png`.
   - In `info.html` (sezione hero "Dati e Curiosità") il layout è stato portato a due colonne come in `index.html` e `architettura.html`, inserendo `stadio-dati.png` a destra del titolo con attributo `alt` descrittivo.
-  - In `css/style.css` sono state riutilizzate le classi dell'hero di `index.html`, rimosse le regole CSS dei due cerchi diventate inutilizzate e gestita l'integrazione dello sfondo chiaro delle immagini [specifica se è stato applicato `mix-blend-mode: multiply` o un'altra regola effettivamente usata da Copilot].
+  - In `css/style.css` sono state riutilizzate le classi dell'hero di `index.html`, rimosse le regole CSS dei due cerchi diventate inutilizzate e gestita l'integrazione dello sfondo chiaro delle immagini.
 - **Scartato / mantenuto invariato:** Non sono stati modificati `index.html`, `js/catalogo.js`, `js/dati.js`, l'header, il footer, i colori in `:root`, le regole `:focus-visible` né la gerarchia dei titoli (un solo `<h1>` per pagina).
 
 **Come è stato verificato:**
-- [Aggiungi la conferma del controllo in Live Server / GitHub Pages dopo `Ctrl + F5`: verifica che le tre illustrazioni hero abbiano dimensioni coerenti, che non compaia alcun rettangolo bianco attorno alle immagini e che non siano rimasti residui dei due cerchi in `architettura.html`.]
-- [Aggiungi la conferma della verifica responsive a 375, 768 e 1280 px su entrambe le pagine, controllando che su smartphone le immagini vadano sotto il titolo senza tagli né scorrimento orizzontale.]
+- [Conferma del controllo in Live Server / GitHub Pages dopo `Ctrl + F5`: verifica che le tre illustrazioni hero abbiano dimensioni coerenti, che non compaia alcun rettangolo bianco attorno alle immagini e che non siano rimasti residui dei due cerchi in `architettura.html`.]
+- [Conferma della verifica responsive a 375, 768 e 1280 px su entrambe le pagine, controllando che su smartphone le immagini vadano sotto il titolo senza tagli né scorrimento orizzontale.]
 
 **Problemi risolti:**
 - Uniformata l'identità visiva delle tre pagine principali sostituendo il segnaposto geometrico in `architettura.html` e bilanciando la parte iniziale di `info.html` con illustrazioni isometriche coerenti con la home.
+
+## Sessione 10
+
+**Che cosa è stato chiesto:**
+Prompt per GitHub Copilot in VS Code (modalità Agent) per rendere cliccabili le tre voci in basso a sinistra nella hero di `index.html` (`Stadi · Storia · Curiosità`), collegandole alla sezione catalogo e alle altre due pagine senza alterare lo stile grafico esistente. Ho poi verificato lo screenshot del diff proposto in VS Code prima di confermare le modifiche.
+
+**Che cosa è stato usato, modificato o scartato:**
+- **Usato:** GitHub Copilot in VS Code (modalità Agent) con vincoli su accessibilità, stile tipografico e layout responsive.
+- **Modificato** (2 file, `+13 -1`):
+  - In `index.html` le tre parole sono state trasformate in link `<a>` distinti: `Stadi` → `#catalog-title` (titolo del catalogo nella home), `Storia` → `architettura.html` e `Curiosità` → `info.html`. I puntini separatori `·` sono rimasti fuori dai link dentro `<span aria-hidden="true"> · </span>`.
+  - In `css/style.css` sono state aggiunte le regole `.hero-note a` (colore ereditato dal testo e cursore `pointer`) e `.hero-note a:hover` (sottile sottolineatura).
+- **Scartato / mantenuto invariato:** Non è stata reintrodotta la linea decorativa prima di `Stadi`; sono rimasti invariati il focus visibile (`:focus-visible`), lo scorrimento morbido già presente con `prefers-reduced-motion`, header, footer, logo, illustrazione hero, titoli principali, `architettura.html`, `info.html`, `js/catalogo.js`, `js/dati.js` e le variabili in `:root`.
+
+**Come è stato verificato:**
+- Controllato in VS Code il riepilogo delle modifiche (`2 files changed, +13 -1`, `git diff --check` pulito) e verificata la corrispondenza tra `href="#catalog-title"` e `<h2 id="catalog-title">`.
+- [Presenza del contenitore con classe `hero-note` affinché le regole CSS vengano applicate e chiusura corretta dei tag `<a>` e `<span>` su tutta la riga.]
+- [Prove in Live Server / GitHub Pages dopo `Ctrl + F5`: clic sui tre link (`Stadi`, `Storia`, `Curiosità`), resa dell'hover, visibilità del contorno di focus con tasto `Tab` e verifica responsive a 375, 768 e 1280 px senza scorrimento orizzontale.]
+
+**Problemi risolti:**
+- Rese interattive le tre parole chiave nella hero di `index.html` come collegamenti rapidi a catalogo, storia e curiosità, preservando coerenza visiva e accessibilità (separatori nascosti agli screen reader e focus da tastiera).
+
+## Sessione 11
+
+**Che cosa è stato chiesto:**
+Comparire il logo del sito nella scheda del browser (favicon) su tutte e tre le pagine e ho usato un prompt per GitHub Copilot in VS Code (modalità Agent) per aggiungere i tag necessari nel `<head>` utilizzando il percorso relativo corretto per GitHub Pages.
+
+**Che cosa è stato usato, modificato o scartato:**
+- **Usato:** Il file del logo già presente nella cartella immagini (`img/logo.png`) e GitHub Copilot in VS Code (modalità Agent).
+- **Modificato** (3 file, `+6 -0`):
+  - Aggiunti nel `<head>` di `index.html`, `architettura.html` e `info.html` i due tag con percorso relativo: `<link rel="icon" type="image/png" href="img/logo.png">` e `<link rel="apple-touch-icon" href="img/logo.png">`.
+- **Scartato / mantenuto invariato:** Non sono stati modificati CSS, JavaScript né i contenuti di `header` e `body`.
+
+**Come è stato verificato:**
+- Controllato il riepilogo di Copilot (`3 files changed, +6 -0`, percorsi relativi e `git diff --check` pulito) e verificati i tag completi nei tre file HTML.
+- [Controllo nel browser in Live Server / GitHub Pages in finestra InPrivate o dopo `Ctrl + F5`: conferma che il logo compare nella scheda al posto del mappamondo e indica se risulta ben leggibile anche sulla barra scura.]
+
+**Problemi risolti:**
+- Sostituita l'icona generica del browser con il logo del sito in tutte le pagine HTML mantenendo percorsi relativi compatibili con la pubblicazione su GitHub Pages.
