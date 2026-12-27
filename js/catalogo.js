@@ -147,6 +147,13 @@
     var title = makeElement("h2", "", "Scheda storica Wikipedia");
     title.id = "wikipedia-dialog-title";
     var body = makeElement("div", "wikipedia-dialog-body");
+    var attribution = makeElement("p", "wikipedia-attribution");
+    attribution.appendChild(document.createTextNode("I testi sono forniti tramite l'API REST pubblica di Wikipedia e sono distribuiti con licenza "));
+    var licenseLink = makeElement("a", "", "Creative Commons Attribuzione-Condividi allo stesso modo 4.0 (CC BY-SA 4.0)");
+    licenseLink.href = "https://creativecommons.org/licenses/by-sa/4.0/deed.it";
+    licenseLink.rel = "license";
+    attribution.appendChild(licenseLink);
+    attribution.appendChild(document.createTextNode("."));
     var closeButton = makeElement("button", "wikipedia-close", "Chiudi");
     closeButton.type = "button";
     closeButton.addEventListener("click", function () {
@@ -159,6 +166,7 @@
     });
     content.appendChild(title);
     content.appendChild(body);
+    content.appendChild(attribution);
     content.appendChild(closeButton);
     dialog.appendChild(content);
     return { element: dialog, body: body, title: title };

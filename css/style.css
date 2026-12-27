@@ -243,6 +243,17 @@ h3 {
   padding: 74px 0 92px;
 }
 
+.catalog-attribution {
+  margin: 18px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.catalog-attribution a,
+.wikipedia-attribution a {
+  color: var(--field);
+}
+
 .section-heading {
   display: flex;
   align-items: flex-end;
@@ -493,6 +504,10 @@ h3 {
 .wikipedia-dialog p {
   color: var(--muted);
   font-size: 14px;
+}
+
+.wikipedia-attribution {
+  margin-top: 20px;
 }
 
 .wikipedia-thumbnail {

@@ -41,20 +41,21 @@
         <p class="lead-copy">Una raccolta accessibile per guardare gli stadi con occhi nuovi, dentro e fuori dal giorno della partita.</p>
         <p>Il sito organizza le schede per nome, città, nazione e capienza, affiancando ai dati essenziali un racconto dei luoghi. L'obiettivo è offrire un punto di partenza per esplorare impianti grandi e piccoli e il loro legame con il territorio.</p>
         <h3>Criteri di raccolta</h3>
-        <p>Le informazioni del catalogo saranno confrontate con fonti pubbliche e aggiornate quando disponibili. Capienza e anno di apertura possono variare in base a ristrutturazioni, configurazioni dell'impianto e criteri adottati dalle fonti.</p>
+        <p>Il catalogo è alimentato da un archivio curato su Google Fogli e pubblicato come CSV; gli approfondimenti storici sono richiesti all'API REST pubblica di Wikipedia. Capienza e anno di apertura possono variare in base a ristrutturazioni, configurazioni dell'impianto e criteri adottati dalle fonti.</p>
       </div>
     </section>
 
     <section class="sources-section" aria-labelledby="sources-title">
       <p class="eyebrow">Trasparenza</p>
       <h2 id="sources-title">Fonti e verifiche</h2>
-      <p>I dati delle future schede saranno verificati consultando più riferimenti, dando priorità alle fonti ufficiali e istituzionali.</p>
+      <p>Queste sono le fonti e i servizi effettivamente utilizzati dal sito; le attribuzioni disponibili sono indicate nell'interfaccia e nelle schede del catalogo.</p>
       <ul class="source-list">
-        <li><span>01</span><div><h3>Società e gestori degli impianti</h3><p>Informazioni ufficiali su stadio, capienza e servizi.</p></div></li>
-        <li><span>02</span><div><h3>Federazioni e competizioni</h3><p>Documentazione tecnica e dati delle competizioni.</p></div></li>
-        <li><span>03</span><div><h3>Fonti storiche e architettoniche</h3><p>Pubblicazioni e archivi per contestualizzare evoluzione e progetto.</p></div></li>
+        <li><span>01</span><div><h3>Dati del catalogo</h3><p>Archivio curato su <a href="https://docs.google.com/spreadsheets/d/e/2PACX-1vTZ0HO8lEDpfmdqMlings7JPRyO6T_V0eUzH0ANO2WmTvXdeRgqFTlyCAKyEE2jxkvx673qq7BbVe4A/pub?gid=0&amp;single=true&amp;output=csv" target="_blank" rel="noopener noreferrer">Google Fogli</a>, pubblicato in formato CSV. Il browser lo legge con <a href="https://www.papaparse.com/" target="_blank" rel="noopener noreferrer">Papa Parse</a>, distribuito tramite <a href="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js" target="_blank" rel="noopener noreferrer">CDNJS</a>.</p></div></li>
+        <li><span>02</span><div><h3>Approfondimenti testuali</h3><p>Estratti caricati tramite l'API REST pubblica di Wikipedia; i testi sono distribuiti con licenza <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.it" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>. Consulta la <a href="https://www.mediawiki.org/wiki/API:REST_API" target="_blank" rel="noopener noreferrer">documentazione dell'API REST</a>.</p></div></li>
+        <li><span>03</span><div><h3>Immagini</h3><p>Gli URL immagine presenti nel CSV attuale puntano a miniature di <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>. Attribuzione e licenza di ciascuna immagine sono riportate nella relativa scheda, nel campo <code>licenza_immagine</code>.</p></div></li>
+        <li><span>04</span><div><h3>Tipografia e asset grafici</h3><p>Il sito carica i caratteri <a href="https://fonts.google.com/specimen/Playfair+Display" target="_blank" rel="noopener noreferrer">Playfair Display</a> e <a href="https://fonts.google.com/specimen/Inter" target="_blank" rel="noopener noreferrer">Inter</a> da Google Fonts. Il logo e l'illustrazione hero sono asset grafici creati con AI.</p></div></li>
       </ul>
-      <p class="source-note">Le fonti specifiche saranno indicate nelle singole schede del catalogo.</p>
+      <p class="source-note">Le licenze e le attribuzioni delle immagini sono visibili nelle schede del catalogo.</p>
     </section>
   </main>
 
