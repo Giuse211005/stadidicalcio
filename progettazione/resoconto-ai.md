@@ -128,3 +128,23 @@ Ho chiesto come sostituire i contenuti della terza pagina (`info.html`, voce di 
 **Problemi risolti:**
 - Trasformata la terza pagina in un contenuto realmente pertinente ("Dati e Curiosità") senza rompere i link del menu né perdere il riquadro di fonti e licenze richiesto dalla traccia.
 - Ridotto il rischio di informazioni inventate o obsolete separando le metriche (calcolate automaticamente dal CSV) dalle curiosità storiche (basate su fonti e URL reali inseriti nel prompt).
+
+## Sessione 8
+
+**Che cosa è stato chiesto:**
+Ho chiesto di analizzare la consegna d'esame (`requisiti-progetto-esame-finale.pdf`) per capire quali note su fonti e licenze siano davvero obbligatorie sulle pagine del sito e quali possano stare solo nel `README.md`. Ho poi generato un prompt per GitHub Copilot su VS Code (modalità Agent) per rimuovere il riquadro riassuntivo in `info.html` e semplificare le frasi tecniche ridondanti sotto il catalogo in `index.html` e sotto le statistiche in `info.html`, lasciando intatte le attribuzioni richieste vicino ai dati.
+
+**Che cosa è stato usato, modificato o scartato:**
+- **Usato:** I requisiti della consegna d'esame per distinguere le attribuzioni obbligatorie in pagina da quelle documentabili nel `README.md`, e GitHub Copilot in VS Code (modalità Agent) per applicare la pulizia in modo mirato.
+- **Modificato** (3 file, `+3 -60`):
+  - In `index.html` la nota sotto `#catalogo-stadi` è stata snellita in «Fonte dei dati: Google Fogli.» (mantenendo il link solo sul testo "Google Fogli"), eliminando i riferimenti al CSV, a Wikimedia Commons e al nome del campo `licenza_immagine`.
+  - In `info.html` è stato rimosso l'intero riquadro finale «Trasparenza / Fonti e licenze» e la nota sotto le statistiche è stata semplificata in «Dati: archivio su Google Fogli.».
+  - In `css/style.css` sono state eliminate le regole diventate inutilizzate per `.credits-section`, `.credits-list` e i relativi adattamenti responsive.
+- **Scartato / mantenuto invariato:** Non sono state toccate le didascalie con autore, licenza e Wikimedia Commons sotto le foto, la nota su API REST di Wikipedia e licenza CC BY-SA 4.0 nella finestra modale, i link «Fonte:» delle 10 curiosità, gli attributi di accessibilità né la gestione di caricamento ed errori. Nessuna modifica a `js/catalogo.js`, `js/dati.js` e `architettura.html` (dove non risultavano note tecniche simili). Le voci complete (inclusi Papa Parse da CDN con motivazione, Google Fonts e grafica AI) verranno riportate nel `README.md`.
+
+**Come è stato verificato:**
+- Controllato il riepilogo delle modifiche di Copilot (`3 files changed, +3 -60`) e la pulizia del diff (`git diff --check`), verificando che gli elementi vincolati non fossero stati alterati.
+- [Aggiungi qui la conferma del controllo visivo nel browser su Live Server o GitHub Pages dopo `Ctrl + F5`: es. verifica degli spazi sopra il footer in `index.html` e `info.html` e della leggibilità/funzionamento del link «Google Fogli».]
+
+**Problemi risolti:**
+- Eliminati dall'interfaccia pubblica il riquadro ridondante in `info.html` e i tecnicismi superflui (CSV e nome colonna `licenza_immagine`), mantenendo pagine più pulite ma pienamente conformi alla richiesta di citare fonte e licenza vicino ai dati esterni.

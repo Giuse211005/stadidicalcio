@@ -816,41 +816,6 @@ h3 {
   line-height: 1.45;
 }
 
-.credits-section {
-  margin: 0 0 82px;
-  padding: 26px 30px;
-  background: var(--paper);
-  border: 1px solid var(--line);
-}
-
-.credits-section > .eyebrow {
-  margin-bottom: 8px;
-}
-
-.credits-section h2 {
-  margin: 0 0 18px;
-  color: var(--field);
-  font-size: clamp(28px, 4vw, 38px);
-  font-weight: 500;
-  line-height: 1.2;
-}
-
-.credits-list {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 9px 28px;
-  margin: 0;
-  padding: 0;
-  color: var(--muted);
-  font-size: 13px;
-  list-style: none;
-}
-
-.credits-list strong,
-.credits-list a {
-  color: var(--field);
-}
-
 .site-footer {
   display: flex;
   width: min(100% - 64px, 1240px);
@@ -1041,8 +1006,7 @@ h3 {
   }
 
   .archive-stats-grid,
-  .curiosities-grid,
-  .credits-list {
+  .curiosities-grid {
     grid-template-columns: minmax(0, 1fr);
   }
 
@@ -1053,11 +1017,6 @@ h3 {
   .archive-stat,
   .curiosity-card {
     padding: 19px;
-  }
-
-  .credits-section {
-    margin-bottom: 62px;
-    padding: 21px 18px;
   }
 
   .filter-field input,
