@@ -32,3 +32,21 @@ Dopo aver attivato GitHub Pages sulla repository pubblica (`https://giuse211005.
 - Installazione di Git su Windows e configurazione dell'identità locale (`git config --global user.name` e `user.email`) necessaria per eseguire il primo commit.
 - Collegamento manuale al repository remoto già presente su GitHub tramite `git remote add origin` e `git push -u origin main`.
 - Verifica del sito tramite protocollo HTTPS su GitHub Pages dopo aver riscontrato che l'apertura diretta del file locale (`file://`) causava il blocco CORS del browser verso il CSV esterno.
+
+## Sessione 3
+
+**Che cosa è stato chiesto:**
+Ho usato Google Gemini per farmi guidare sull'inserimento di logo e illustrazione nella sezione hero e per generare due immagini coerenti con la palette del sito: un logo monocromatico stilizzato senza testo e un'illustrazione isometrica dello stadio che unisse architettura classica e moderna. Ho poi chiesto a GitHub Copilot su VS Code di rimuovere i cerchi decorativi intorno allo stadio, ingrandire l'illustrazione e riequilibrare il layout della hero su tutte le dimensioni dello schermo.
+
+**Che cosa è stato usato, modificato o scartato:**
+- **Usato:** La versione semplificata del logo monocromatico e l'illustrazione isometrica dello stadio senza cornice né linee esterne, inserite nella cartella `img/` e integrate in HTML/CSS con percorsi relativi; le modifiche di Copilot alla griglia della sezione hero in `index.html` e `css/style.css`.
+- **Modificato:** Ho personalizzato manualmente i testi editoriali della home (occhiello, titolo, sottotitolo e riga inferiore) e le voci del menu di navigazione (`Home / Atlante`, `Storia e Architettura del calcio`, `Dati e Curiosità`).
+- **Scartato:** Ho scartato la prima proposta di logo troppo dettagliata e la prima illustrazione dello stadio in prospettiva dentro una cornice circolare con linee decorative, perché troppo complesse e poco coerenti con il layout che volevo ottenere. Ho inoltre corretto la prima interpretazione dell'assistente, che aveva generato un'immagine di esempio anziché spiegare come inserire i file nel codice.
+
+**Come è stato verificato:**
+Ho controllato l'anteprima in VS Code a 375, 768 e 1280 px verificando che logo e illustrazione si caricassero correttamente senza scorrimento orizzontale, e ho verificato lo stesso risultato online su GitHub Pages dopo la sincronizzazione.
+
+**Problemi risolti:**
+- Eliminati i due cerchi decorativi sovrapposti e lo spazio vuoto eccessivo attorno all'illustrazione nella sezione hero, ottenendo proporzioni equilibrate tra titolo e immagine.
+- Sostituito il segnaposto circolare `TC` nell'header con il logo grafico in tutte e tre le pagine mantenendo l'identità visiva coerente.
+
