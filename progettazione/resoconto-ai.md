@@ -148,3 +148,24 @@ Ho chiesto di analizzare la consegna d'esame (`requisiti-progetto-esame-finale.p
 
 **Problemi risolti:**
 - Eliminati dall'interfaccia pubblica il riquadro ridondante in `info.html` e i tecnicismi superflui (CSV e nome colonna `licenza_immagine`), mantenendo pagine più pulite ma pienamente conformi alla richiesta di citare fonte e licenza vicino ai dati esterni.
+
+## Sessione 9
+
+**Che cosa è stato chiesto:**
+Ho chiesto di generare due nuove illustrazioni PNG nello stesso stile isometrico di `stadio-hero.png` — una di uno stadio in fase di costruzione per `architettura.html` e una a tema dati e curiosità per `info.html` — e di preparare un prompt per GitHub Copilot in VS Code (modalità Agent) per inserirle nelle sezioni hero delle due pagine con le stesse dimensioni e proporzioni della home.
+
+**Che cosa è stato usato, modificato o scartato:**
+- **Usato:** Immagini generate con AI partendo dallo stile di riferimento di `stadio-hero.png` e prompt per GitHub Copilot in VS Code (modalità Agent) per aggiornare il layout delle due sezioni hero.
+- **Modificato:**
+  - Aggiunti due nuovi file PNG nella stessa cartella di `stadio-hero.png`: `stadio-architettura.png` (stadio in costruzione con gru e ponteggi) e `stadio-dati.png` (stadio con etichette, grafici, strumenti di misura e linea temporale) [verifica i nomi e i percorsi esatti effettivamente salvati nel progetto].
+  - In `architettura.html` (sezione hero "La forma della passione.") è stato rimosso l'elemento grafico con i due cerchi concentrici e sostituito con `stadio-architettura.png`, dotato di attributo `alt` descrittivo e delle stesse dimensioni e proporzioni di `stadio-hero.png`.
+  - In `info.html` (sezione hero "Dati e Curiosità") il layout è stato portato a due colonne come in `index.html` e `architettura.html`, inserendo `stadio-dati.png` a destra del titolo con attributo `alt` descrittivo.
+  - In `css/style.css` sono state riutilizzate le classi dell'hero di `index.html`, rimosse le regole CSS dei due cerchi diventate inutilizzate e gestita l'integrazione dello sfondo chiaro delle immagini [specifica se è stato applicato `mix-blend-mode: multiply` o un'altra regola effettivamente usata da Copilot].
+- **Scartato / mantenuto invariato:** Non sono stati modificati `index.html`, `js/catalogo.js`, `js/dati.js`, l'header, il footer, i colori in `:root`, le regole `:focus-visible` né la gerarchia dei titoli (un solo `<h1>` per pagina).
+
+**Come è stato verificato:**
+- [Aggiungi la conferma del controllo in Live Server / GitHub Pages dopo `Ctrl + F5`: verifica che le tre illustrazioni hero abbiano dimensioni coerenti, che non compaia alcun rettangolo bianco attorno alle immagini e che non siano rimasti residui dei due cerchi in `architettura.html`.]
+- [Aggiungi la conferma della verifica responsive a 375, 768 e 1280 px su entrambe le pagine, controllando che su smartphone le immagini vadano sotto il titolo senza tagli né scorrimento orizzontale.]
+
+**Problemi risolti:**
+- Uniformata l'identità visiva delle tre pagine principali sostituendo il segnaposto geometrico in `architettura.html` e bilanciando la parte iniziale di `info.html` con illustrazioni isometriche coerenti con la home.
