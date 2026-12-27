@@ -107,3 +107,24 @@ Ho chiesto prima come eliminare la piccola linea orizzontale decorativa davanti 
 **Problemi risolti:**
 - Ripulita la parte inferiore della sezione hero eliminando il tratto decorativo prima di `STADI · STORIA · CURIOSITÀ`.
 - Eliminato il disallineamento verticale tra le schede affiancate causato dalla diversa lunghezza di titoli (es. *Estadio Santiago Bernabéu*) e nomi degli architetti (es. *Camp Nou*), portando tutti i blocchi informativi e i pulsanti verdi alla stessa altezza.
+
+## Sessione 7
+
+**Che cosa è stato chiesto:**
+Ho chiesto come sostituire i contenuti della terza pagina (`info.html`, voce di menu "Dati e Curiosità") mantenendo i requisiti di attribuzione, e come evitare che GitHub Copilot inventasse date, capienze o link non reali. Ho poi raccolto fonti ufficiali ed enciclopediche per tutti i 10 stadi del catalogo e preparato un prompt per far aggiornare `info.html` a Copilot in VS Code con un blocco di statistiche dinamiche dal CSV e 10 schede di curiosità verificate.
+
+**Che cosa è stato usato, modificato o scartato:**
+- **Usato:** Link ufficiali ed enciclopedici forniti direttamente nel prompt per ciascuno dei 10 stadi (siti ufficiali di Liverpool FC, FC Barcelona, Real Madrid, Johan Cruijff ArenA, Borussia Dortmund, AC Milan e Wembley Stadium, insieme alle voci Wikipedia di riferimento), la libreria Papa Parse da CDN e lo stesso URL pubblico del CSV di Google Fogli usato nel catalogo.
+- **Modificato:**
+  - In `info.html` sono stati aggiornati il `<title>` (`Dati e Curiosità | Tempio del Calcio`) e il contenuto di `<main>` con le sezioni "Numeri dall'archivio", "Curiosità dagli stadi" (10 schede con link cliccabili alle fonti) e il riquadro compatto "Fonti e licenze" in fondo alla pagina.
+  - Creato `js/dati.js` [verifica il nome esatto del file creato da Copilot] per calcolare in tempo reale dal CSV totale stadi, capienza complessiva, capienza media, stadio più capiente, stadio più antico e distribuzione per nazione, gestendo i 4 stati (caricamento, dati, nessun dato, errore con pulsante "Riprova").
+  - Aggiornato `css/style.css` con le regole per la griglia responsive e l'allineamento verticale delle schede e dei link alle fonti, riutilizzando esclusivamente le variabili colore in `:root`.
+- **Scartato:** Non ho lasciato che l'AI generasse curiosità, numeri o URL a memoria, per evitare errori e link inesistenti; ho escluso dalle schede editoriali i riferimenti alla capienza attuale per non entrare in conflitto con i dati dinamici del CSV. Sono rimasti invariati il nome del file `info.html`, l'header, il footer, `index.html`, `architettura.html` e `js/catalogo.js`.
+
+**Come è stato verificato:**
+- [Indica quali controlli hai effettuato nel browser su Live Server o su GitHub Pages dopo `Ctrl + F5`: es. verifica che i numeri calcolati in `info.html` corrispondano ai dati del Foglio Google (10 stadi), controllo degli stati del CSV e apertura dei link esterni alle fonti per accertarne il funzionamento e la coerenza dei fatti.]
+- [Indica la verifica grafica e di accessibilità: layout a 375, 768 e 1280 px senza scorrimento orizzontale, contrasto leggibile e navigazione con tasto Tab.]
+
+**Problemi risolti:**
+- Trasformata la terza pagina in un contenuto realmente pertinente ("Dati e Curiosità") senza rompere i link del menu né perdere il riquadro di fonti e licenze richiesto dalla traccia.
+- Ridotto il rischio di informazioni inventate o obsolete separando le metriche (calcolate automaticamente dal CSV) dalle curiosità storiche (basate su fonti e URL reali inseriti nel prompt).

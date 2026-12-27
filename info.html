@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Obiettivi, criteri e fonti del progetto Tempio del Calcio.">
-  <title>Progetto e Fonti | Tempio del Calcio</title>
+  <title>Dati e Curiosità | Tempio del Calcio</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -22,41 +22,136 @@
   </header>
 
   <main>
-    <section class="editorial-hero page-hero" aria-labelledby="page-title">
-      <p class="eyebrow">Una guida in divenire</p>
-      <h1 id="page-title">Conoscere<br><em>i luoghi del gioco.</em></h1>
-      <p class="hero-intro">Tempio del Calcio è un progetto editoriale dedicato agli stadi europei: alla loro identità, alla loro architettura e alle storie che custodiscono.</p>
-      <div class="hero-note">
-        <span class="note-rule" aria-hidden="true"></span>
-        <span>Progetto · Metodo · Fonti</span>
+    <section class="editorial-hero data-hero" aria-labelledby="page-title">
+      <p class="eyebrow">Numeri, storie e curiosità</p>
+      <h1 id="page-title">Dati e Curiosità</h1>
+      <p class="hero-intro">Esplora i numeri dell'archivio e le storie che rendono ogni stadio un luogo unico.</p>
+    </section>
+
+    <section class="statistics-section" aria-labelledby="statistics-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Il catalogo in numeri</p>
+          <h2 id="statistics-title">Numeri dall'archivio</h2>
+        </div>
+      </div>
+      <div id="archive-statistics" class="archive-statistics" aria-live="polite" aria-busy="true"></div>
+      <p class="statistics-source-note">Dati calcolati in tempo reale dall'archivio curato su Google Fogli pubblicato in formato CSV.</p>
+    </section>
+
+    <section class="curiosities-section" aria-labelledby="curiosities-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Storie da ogni curva</p>
+          <h2 id="curiosities-title">Curiosità dagli stadi</h2>
+        </div>
+      </div>
+      <div class="curiosities-grid">
+        <article class="curiosity-card">
+          <h3>Anfield</h3>
+          <p class="curiosity-location">Liverpool, Regno Unito</p>
+          <p>Prima di diventare la casa del Liverpool, fu lo stadio dell'Everton tra il 1884 e il 1892. Il 1° settembre 1906 ospitò la prima partita davanti alla celebre tribuna Spion Kop (Liverpool-Stoke 1-0, 30.000 spettatori): durante l'estate ai lavori parteciparono anche i dirigenti e l'allenatore Tom Watson. Il record storico di pubblico risale al 2 febbraio 1952 con 61.905 spettatori contro il Wolverhampton Wanderers.</p>
+          <div class="curiosity-sources">
+            <a href="https://www.liverpoolfc.com/news/120-years-ago-today-story-anfields-famous-spion-kop-begins" target="_blank" rel="noopener noreferrer">Fonte: Liverpool FC</a>
+            <a href="https://en.wikipedia.org/wiki/Anfield" target="_blank" rel="noopener noreferrer">Fonte: Wikipedia (EN)</a>
+          </div>
+        </article>
+        <article class="curiosity-card">
+          <h3>Camp Nou</h3>
+          <p class="curiosity-location">Barcellona, Spagna</p>
+          <p>Inaugurato il 24 settembre 1957, portò ufficialmente il nome Camp Nou soltanto dopo un voto dei soci nel 2000-2001 (68,25% dei voti). Il presidente Francesc Miró-Sans e l'architetto Francesc Mitjans erano cugini. Il record di presenze risale al 5 marzo 1986, quando 120.000 spettatori assistettero ai quarti di Coppa dei Campioni contro la Juventus.</p>
+          <div class="curiosity-sources">
+            <a href="https://www.fcbarcelona.com/en/club/news/742737/24-september-1957-the-day-the-camp-nou-dream-came-true-at-last" target="_blank" rel="noopener noreferrer">Fonte: FC Barcelona</a>
+            <a href="https://en.wikipedia.org/wiki/Camp_Nou" target="_blank" rel="noopener noreferrer">Fonte: Wikipedia (EN)</a>
+          </div>
+        </article>
+        <article class="curiosity-card">
+          <h3>Estadio Santiago Bernabéu</h3>
+          <p class="curiosity-location">Madrid, Spagna</p>
+          <p>Inaugurato il 14 dicembre 1947 come Nuevo Estadio Chamartín, nel 1957 diventò lo stadio meglio illuminato al mondo e nel 2006 fu il primo a controllo centralizzato. Ha ospitato anche eventi fuori dal comune, come l'arrivo a cronometro della Vuelta de España 2002 direttamente sul prato e la finale di Coppa Libertadores 2018 (River Plate-Boca Juniors 3-1).</p>
+          <div class="curiosity-sources">
+            <a href="https://www.realmadrid.com/en-US/bernabeu-stadium/new-stadium/a-legendary-stadium" target="_blank" rel="noopener noreferrer">Fonte: Real Madrid</a>
+            <a href="https://it.wikipedia.org/wiki/Stadio_Santiago_Bernab%C3%A9u" target="_blank" rel="noopener noreferrer">Fonte: Wikipedia (IT)</a>
+          </div>
+        </article>
+        <article class="curiosity-card">
+          <h3>Johan Cruijff ArenA</h3>
+          <p class="curiosity-location">Amsterdam, Paesi Bassi</p>
+          <p>L'impianto pesa 150.000 tonnellate poggiate su 1.650 pali sotterranei, raggiunge 78 metri d'altezza e ha un secondo anello inclinato di 36,9°. Oggi integra 4.200 pannelli solari sul tetto e una batteria da 3 MW. Nei primi dieci anni, però, l'ombra del tetto retrattile rese così difficile far crescere l'erba naturale che il manto fu sostituito 45 volte.</p>
+          <div class="curiosity-sources">
+            <a href="https://www.johancruijffarena.nl/en/discover-the-arena/school-presentation/" target="_blank" rel="noopener noreferrer">Fonte: Johan Cruijff ArenA</a>
+            <a href="https://en.wikipedia.org/wiki/Johan_Cruyff_Arena" target="_blank" rel="noopener noreferrer">Fonte: Wikipedia (EN)</a>
+          </div>
+        </article>
+        <article class="curiosity-card">
+          <h3>Old Trafford</h3>
+          <p class="curiosity-location">Manchester, Regno Unito</p>
+          <p>Il tunnel centrale è l'unica parte sopravvissuta all'impianto originale del 1910 dopo i bombardamenti della Seconda Guerra Mondiale (lo stadio restò quasi dieci anni senza gare di campionato fino al 1949). Il record storico di 76.962 spettatori fu stabilito nel 1939 da Wolverhampton e Grimsby Town. Il centro del campo è circa 23 cm più alto dei bordi per il drenaggio e sotto il prato corrono 37 km di tubi di riscaldamento.</p>
+          <div class="curiosity-sources">
+            <a href="https://en.wikipedia.org/wiki/Old_Trafford" target="_blank" rel="noopener noreferrer">Fonte: Wikipedia (EN)</a>
+          </div>
+        </article>
+        <article class="curiosity-card">
+          <h3>Signal Iduna Park / Westfalenstadion</h3>
+          <p class="curiosity-location">Dortmund, Germania</p>
+          <p>Inaugurato il 2 aprile 1974 con un'amichevole benefica gratuita contro i rivali dello Schalke 04 (0-3), ospitò una striscia d'imbattibilità della nazionale tedesca durata oltre 32 anni, interrotta solo dalla semifinale mondiale 2006 vinta 2-0 d.t.s. dall'Italia. Dal 1999 la Südtribüne conta 24.454 posti in piedi e dal 2003 gli otto piloni esterni gialli alti 62 metri hanno sostituito quelli interni.</p>
+          <div class="curiosity-sources">
+            <a href="https://www.bvb.de/de/en/news/news-overview/news.html/eng/News/Overview/Higher-wider-further-the-expansion-of-the-stadium-in-pictures.html" target="_blank" rel="noopener noreferrer">Fonte: Borussia Dortmund (BVB)</a>
+            <a href="https://de.wikipedia.org/wiki/Signal_Iduna_Park" target="_blank" rel="noopener noreferrer">Fonte: Wikipedia (DE)</a>
+          </div>
+        </article>
+        <article class="curiosity-card">
+          <h3>Stadio Giuseppe Meazza / San Siro</h3>
+          <p class="curiosity-location">Milano, Italia</p>
+          <p>Costruito in soli 13 mesi (agosto 1925 - settembre 1926) come stadio all'inglese senza pista d'atletica, ospitava inizialmente sotto le tribune scuderie, fienili e magazzini di foraggio per gli ippodromi vicini. È condiviso con l'Inter dalla stagione 1947/48; per Italia '90 vennero aggiunte le 11 torri cilindriche e il 5 ottobre 1996 fu inaugurato il museo comune dei due club.</p>
+          <div class="curiosity-sources">
+            <a href="https://www.acmilan.com/it/club/le-sedi/san-siro" target="_blank" rel="noopener noreferrer">Fonte: AC Milan</a>
+            <a href="https://it.wikipedia.org/wiki/Stadio_Giuseppe_Meazza" target="_blank" rel="noopener noreferrer">Fonte: Wikipedia (IT)</a>
+          </div>
+        </article>
+        <article class="curiosity-card">
+          <h3>Stadio Luigi Ferraris</h3>
+          <p class="curiosity-location">Genova, Italia</p>
+          <p>Noto come Campo di Via del Piano fino al 1932, è il più antico stadio calcistico italiano ancora in attività (1911). Durante la cerimonia di intitolazione a Luigi Ferraris la sua medaglia d'argento al valor militare venne sepolta vicino alla porta sotto la Gradinata Nord.</p>
+          <div class="curiosity-sources">
+            <a href="https://it.wikipedia.org/wiki/Stadio_Luigi_Ferraris" target="_blank" rel="noopener noreferrer">Fonte: Wikipedia (IT)</a>
+          </div>
+        </article>
+        <article class="curiosity-card">
+          <h3>Stadio Olimpico</h3>
+          <p class="curiosity-location">Roma, Italia</p>
+          <p>Nacque tra il 1928 e il 1932 come Stadio dei Cipressi (pensato per 100.000 spettatori) e nel 1944 servì come base logistica per le truppe angloamericane. Nel 1953 aveva un fossato di 2 m x 1,90 m attorno alla pista d'atletica. Il record certificato di pubblico è di 78.886 spettatori (1973-74); per Italia '90 ricevette la copertura in teflon e fibra di vetro sospesa su funi.</p>
+          <div class="curiosity-sources">
+            <a href="https://it.wikipedia.org/wiki/Stadio_Olimpico_(Roma)" target="_blank" rel="noopener noreferrer">Fonte: Wikipedia (IT)</a>
+          </div>
+        </article>
+        <article class="curiosity-card">
+          <h3>Wembley Stadium</h3>
+          <p class="curiosity-location">Londra, Regno Unito</p>
+          <p>L'impianto originale del 1923 fu costruito in 300 giorni (750.000 sterline) per la British Empire Exhibition e salvato dalla demolizione grazie alle corse dei levrieri introdotte da Arthur Elvin. È legato alla White Horse Final del 1923 e alle prime finali di FA Cup trasmesse in radio (1927) e in TV (1938). Nel nuovo Wembley (2007) il primo gol ufficiale arrivò dopo 28 secondi grazie all'italiano Giampaolo Pazzini.</p>
+          <div class="curiosity-sources">
+            <a href="https://www.wembleystadium.com/about/Wembley-100/Our-Story-WS-Evergreen" target="_blank" rel="noopener noreferrer">Fonte: Wembley Stadium</a>
+            <a href="https://en.wikipedia.org/wiki/Wembley_Stadium" target="_blank" rel="noopener noreferrer">Fonte: Wikipedia (EN)</a>
+          </div>
+        </article>
       </div>
     </section>
 
-    <section class="story-section info-section" aria-labelledby="project-title">
-      <div class="story-intro">
-        <p class="eyebrow">Il progetto</p>
-        <h2 id="project-title">Un atlante per orientarsi</h2>
-      </div>
-      <div class="story-copy">
-        <p class="lead-copy">Una raccolta accessibile per guardare gli stadi con occhi nuovi, dentro e fuori dal giorno della partita.</p>
-        <p>Il sito organizza le schede per nome, città, nazione e capienza, affiancando ai dati essenziali un racconto dei luoghi. L'obiettivo è offrire un punto di partenza per esplorare impianti grandi e piccoli e il loro legame con il territorio.</p>
-        <h3>Criteri di raccolta</h3>
-        <p>Il catalogo è alimentato da un archivio curato su Google Fogli e pubblicato come CSV; gli approfondimenti storici sono richiesti all'API REST pubblica di Wikipedia. Capienza e anno di apertura possono variare in base a ristrutturazioni, configurazioni dell'impianto e criteri adottati dalle fonti.</p>
-      </div>
-    </section>
-
-    <section class="sources-section" aria-labelledby="sources-title">
+    <section class="credits-section" aria-labelledby="credits-title">
       <p class="eyebrow">Trasparenza</p>
-      <h2 id="sources-title">Fonti e verifiche</h2>
-      <p>Queste sono le fonti e i servizi effettivamente utilizzati dal sito; le attribuzioni disponibili sono indicate nell'interfaccia e nelle schede del catalogo.</p>
-      <ul class="source-list">
-        <li><span>01</span><div><h3>Dati del catalogo</h3><p>Archivio curato su <a href="https://docs.google.com/spreadsheets/d/e/2PACX-1vTZ0HO8lEDpfmdqMlings7JPRyO6T_V0eUzH0ANO2WmTvXdeRgqFTlyCAKyEE2jxkvx673qq7BbVe4A/pub?gid=0&amp;single=true&amp;output=csv" target="_blank" rel="noopener noreferrer">Google Fogli</a>, pubblicato in formato CSV. Il browser lo legge con <a href="https://www.papaparse.com/" target="_blank" rel="noopener noreferrer">Papa Parse</a>, distribuito tramite <a href="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js" target="_blank" rel="noopener noreferrer">CDNJS</a>.</p></div></li>
-        <li><span>02</span><div><h3>Approfondimenti testuali</h3><p>Estratti caricati tramite l'API REST pubblica di Wikipedia; i testi sono distribuiti con licenza <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.it" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>. Consulta la <a href="https://www.mediawiki.org/wiki/API:REST_API" target="_blank" rel="noopener noreferrer">documentazione dell'API REST</a>.</p></div></li>
-        <li><span>03</span><div><h3>Immagini</h3><p>Gli URL immagine presenti nel CSV attuale puntano a miniature di <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>. Attribuzione e licenza di ciascuna immagine sono riportate nella relativa scheda, nel campo <code>licenza_immagine</code>.</p></div></li>
-        <li><span>04</span><div><h3>Tipografia e asset grafici</h3><p>Il sito carica i caratteri <a href="https://fonts.google.com/specimen/Playfair+Display" target="_blank" rel="noopener noreferrer">Playfair Display</a> e <a href="https://fonts.google.com/specimen/Inter" target="_blank" rel="noopener noreferrer">Inter</a> da Google Fonts. Il logo e l'illustrazione hero sono asset grafici creati con AI.</p></div></li>
+      <h2 id="credits-title">Fonti e licenze</h2>
+      <ul class="credits-list">
+        <li><strong>Dati:</strong> archivio curato su <a href="https://docs.google.com/spreadsheets/d/e/2PACX-1vTZ0HO8lEDpfmdqMlings7JPRyO6T_V0eUzH0ANO2WmTvXdeRgqFTlyCAKyEE2jxkvx673qq7BbVe4A/pub?gid=0&amp;single=true&amp;output=csv" target="_blank" rel="noopener noreferrer">Google Fogli, pubblicato come CSV</a>.</li>
+        <li><strong>Testi:</strong> API REST pubblica di Wikipedia, con licenza <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.it" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>.</li>
+        <li><strong>Immagini:</strong> Wikimedia Commons; attribuzione e licenza sono riportate nel campo <code>licenza_immagine</code> di ogni scheda.</li>
+        <li><strong>Caratteri:</strong> Playfair Display e Inter tramite Google Fonts.</li>
+        <li><strong>Parsing CSV:</strong> Papa Parse distribuito tramite CDNJS.</li>
+        <li><strong>Grafica:</strong> logo e illustrazione hero creati con AI.</li>
       </ul>
-      <p class="source-note">Le licenze e le attribuzioni delle immagini sono visibili nelle schede del catalogo.</p>
     </section>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+    <script src="js/dati.js"></script>
   </main>
 
   <footer class="site-footer">
